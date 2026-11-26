@@ -18,7 +18,7 @@ export const contactPage = {
     ro: 'Ai feedback, idei sau întrebări despre Setul de instrumente pentru economia circulară? Folosește formularul de mai jos pentru a lua legătura cu echipa noastră sau contactează prin e-mail persoana de contact locală. Așteptăm cu interes sugestiile tale, experiențele împărtășite și solicitările de sprijin.',
     hy: 'Ունե՞ք արդյոք կարծիքներ, առաջարկներ կամ հարցեր Շրջանաձև տնտեսության գործիքակազմի (Circular Economy Toolbox) վերաբերյալ։ Մեր թիմի հետ կապ հաստատելու համար կարող եք լրացնել ստորև ներկայացված ձևաթուղթը կամ էլեկտրոնային փոստով դիմել Ձեր երկրի պատասխանատու կոնտակտային անձին։ Մենք սիրով կընդունենք Ձեր առաջարկները, փորձի փոխանակմանն ուղղված արձագանքներն ու աջակցության վերաբերյալ հարցումները։'
   },
-  contactDetailsTitle: { en: 'Contact us', uk: 'Зв’язатися з нами', ro: 'Contactează-ne', hy: 'Կապ հաստատեք մեզ հետ։' },
+  contactDetailsTitle: { en: 'Contact us', uk: 'Контакти', ro: 'Contactează-ne', hy: 'Կապ հաստատեք մեզ հետ։' },
   contactDetails: {
     en: 'For general questions or inquiries not covered by the form, please contact your relevant focal point or the UNIDO project team.',
     uk: 'Якщо у Вас виникли загальні запитання або питання, на які немає відповідей у цій формі, зверніться до відповідного національного координатора у Вашій країні або до команди проєкту ЮНІДО.',
