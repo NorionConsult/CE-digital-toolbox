@@ -11,12 +11,12 @@
 export const contactPage = {
   pageTitle: { en: 'Contact | Circular Economy Toolbox', uk: 'Контакти | Інструментарій циркулярної економіки', ro: 'Contact | Set de instrumente pentru economia circulară', hy: 'Կապ | Շրջանաձեւ տնտեսության գործիքակազմ' },
   eyebrow: { en: 'Contact', uk: 'Контакти', ro: 'Contact', hy: 'Կոնտակտային տվյալներ' },
-  title: { en: 'Feedback and contributions', uk: 'Відгуки та пропозиції', ro: 'Feedback și contribuții', hy: 'Հետադարձ կապ և առաջարկներ' },
+  title: { en: 'Feedback and contributions', uk: 'Відгуки та пропозиції', ro: 'Feedback și contribuții', hy: 'ԿԱՐԾԻՔՆԵՐ և ԱՌԱՋԱՐԿՆԵՐ' },
   intro: {
     en: 'Do you have any feedback, ideas or questions about the Circular Economy Toolbox? Use the form below to get in touch with our team, or contact your local focal point by email. We welcome your suggestions, experiences and requests for support.',
     uk: 'Маєте відгуки, ідеї або запитання щодо Інструментарію циркулярної економіки? Скористайтеся формою нижче, щоб зв’язатися з нашою командою, або напишіть електронного листа відповідній контактній особі у Вашій країні. Ми будемо раді Вашим пропозиціям, досвіду, яким Ви поділитеся, та запитам на підтримку.',
     ro: 'Ai feedback, idei sau întrebări despre Setul de instrumente pentru economia circulară? Folosește formularul de mai jos pentru a lua legătura cu echipa noastră sau contactează prin e-mail persoana de contact locală. Așteptăm cu interes sugestiile tale, experiențele împărtășite și solicitările de sprijin.',
-    hy: 'Ունե՞ք արդյոք կարծիքներ, առաջարկներ կամ հարցեր Շրջանաձև տնտեսության գործիքակազմի (Circular Economy Toolbox) վերաբերյալ։ Մեր թիմի հետ կապ հաստատելու համար կարող եք լրացնել ստորև ներկայացված ձևաթուղթը կամ էլեկտրոնային փոստով դիմել Ձեր երկրի պատասխանատու կոնտակտային անձին։ Մենք սիրով կընդունենք Ձեր առաջարկները, փորձի փոխանակմանն ուղղված արձագանքներն ու աջակցության վերաբերյալ հարցումները։'
+    hy: 'Գործիքակազմից օգտվելիս խնդիրների հանդիպե՞լ եք, ունե՞ք դրա բարելավման առաջարկներ կամ գիտե՞ք որևէ գործիքի մասին, որը նպատակահարմար կլինի ներառել գործիքակազմում։ Կարող եք նաև կիսվել մեր գործիքների կիրառման Ձեր փորձով, ներկայացնել դրանց ներդրման հաջողված փորձի օրինակ կամ գործնական դեպք, ինչպես նաև դիմել ներդրման հավաստագիր ստանալու համար։'
   },
   contactDetailsTitle: { en: 'Contact us', uk: 'Контакти', ro: 'Contactează-ne', hy: 'Կապ հաստատեք մեզ հետ։' },
   contactDetails: {
@@ -62,7 +62,7 @@ export const contactPage = {
       ro: 'Folosește formularul pentru a: || - Solicita îndrumare în alegerea instrumentelor sau planificarea acțiunilor de economie circulară || - Împărtăși progresele tale și solicita un certificat || - Trimite o poveste de succes sau un exemplu de bună practică || - Propune instrumente și resurse noi || - Raporta probleme tehnice și erori de traducere. || Contribuția ta ne ajută să îmbunătățim setul de instrumente și să îl adaptăm mai bine contextului tău.',
       hy: 'Օգտագործեք ձևաթուղթը՝ հետևյալ նպատակներով․ || - Խորհրդատվություն ստանալու համար՝ գործիքների ընտրության կամ շրջանաձև տնտեսությանն ուղղված գործողությունների պլանավորման վերաբերյալ։ || - Կիսվեք Ձեր առաջընթացով և դիմեք հավաստագիր ստանալու համար։ || - Ներկայացրեք հաջողված փորձի պատմություն կամ լավ փորձի օրինակ։ || - Առաջարկեք նոր գործիքներ և տեղեկատվական ռեսուրսներ։ || - Հայտնեք տեխնիկական խնդիրների և թարգմանական սխալների մասին։ || Ձեր կարծիքներն ու առաջարկները կօգնեն մեզ կատարելագործել Գործիքակազմը և այն առավել համապատասխանեցնել Ձեր կարիքներին ու համատեքստին։'
     },
-    buttonLabel: { en: 'Go to form', uk: 'Перейти до форми', ro: 'Mergi la formular', hy: 'Անցնել ձևաթղթին։' },
+    buttonLabel: { en: 'Go to form', uk: 'Перейти до форми', ro: 'Mergi la formular', hy: 'Լրացնել' },
     url: {
       // Shared form for English and any language left empty below.
       en: 'https://forms.cloud.microsoft/pages/responsepage.aspx?id=MUlqQlzsy0-dEDNj69-SgMNG0Zn1xb1LuR1JCdCDGdZURVZKMEVOSzkzSlQ3Tlg4R0YwNTg5MlZUMS4u&route=shorturl',
