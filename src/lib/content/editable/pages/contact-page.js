@@ -22,7 +22,7 @@ export const contactPage = {
   contactDetails: {
     en: 'For general questions or inquiries not covered by the form, please contact your relevant focal point or the UNIDO project team.',
     uk: 'Якщо у Вас виникли загальні запитання або питання, на які немає відповідей у цій формі, зверніться до відповідного національного координатора у Вашій країні або до команди проєкту ЮНІДО.',
-    ro: 'Pentru întrebări generale sau solicitări care nu sunt acoperite de formular, contactează persoana de contact relevantă sau echipa de proiect UNIDO.',
+    ro: 'Pentru întrebări generale sau solicitări care nu sunt acoperite de formular, adresează-te persoanei de contact relevante sau echipei de proiect UNIDO.',
     hy: 'Ձևաթղթում չներառված ընդհանուր հարցերի կամ այլ հարցումների դեպքում խնդրում ենք դիմել Ձեզ համապատասխան պատասխանատու անձին կամ ՄԱԿ-ի Արդյունաբերական զարգացման կազմակերպության (UNIDO) ծրագրային թիմին։'
   },
   contactEmails: [
