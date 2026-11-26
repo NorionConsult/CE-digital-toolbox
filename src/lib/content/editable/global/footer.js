@@ -12,7 +12,7 @@ export const footer = {
         ro: 'Sigla Uniunii Europene',
         hy: 'Եվրոպական միության լոգո'
       },
-      width: '185px'
+      width: '180px'
     },
     {
       src: '/logos/EU4Green-logo.png',
@@ -22,7 +22,7 @@ export const footer = {
         ro: 'Sigla EU4Green',
         hy: 'EU4Green լոգո'
       },
-      width: '72px'
+      width: '55px'
     }
   ],
   copyright: {

@@ -78,6 +78,17 @@ export const site = {
         width: 'clamp(180px, 20vw, 245px)'
       },
       {
+        src: '/logos/EU4Green-logo-header.png',
+        href: 'https://www.eu4greenrecoveryeast.eu/',
+        alt: {
+          en: 'EU4Green logo',
+          uk: 'Логотип EU4Green',
+          ro: 'Sigla EU4Green',
+          hy: 'EU4Green լոգո'
+        },
+        width: 'clamp(70px, 8vw, 96px)'
+      },
+      {
         src: '/logos/UNIDO_logo.png',
         href: 'https://www.unido.org/',
         alt: {
@@ -88,17 +99,6 @@ export const site = {
         },
         width: 'clamp(140px, 20vw, 260px)'
       },
-      {
-        src: '/logos/EU4Green-logo-header.png',
-        href: 'https://www.eu4greenrecoveryeast.eu/',
-        alt: {
-          en: 'EU4Green logo',
-          uk: 'Логотип EU4Green',
-          ro: 'Sigla EU4Green',
-          hy: 'EU4Green լոգո'
-        },
-        width: 'clamp(70px, 8vw, 96px)'
-      }
     ]
   },
   /*
@@ -140,7 +140,7 @@ export const site = {
     {
       label: {
         en: 'Browse Tools',
-        uk: 'Переглянути інструменти',
+        uk: 'Каталог',
         ro: 'Explorează instrumentele',
         hy: 'Դիտել գործիքները'
       },
@@ -167,7 +167,7 @@ export const site = {
     {
       label: {
         en: 'Contact',
-        uk: 'Зв´язатися з нами ',
+        uk: 'Контакти',
         ro: 'Contact',
         hy: 'Կապ'
       },

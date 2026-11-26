@@ -38,7 +38,7 @@ export const home = {
     },
     secondaryButton: {
       en: 'Browse tools',
-      uk: 'Переглянути інструменти',
+      uk: 'Каталог',
       ro: 'Explorează instrumentele',
       hy: 'Դիտել գործիքները'
     }
