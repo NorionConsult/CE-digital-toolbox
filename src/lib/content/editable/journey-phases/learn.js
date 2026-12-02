@@ -163,6 +163,64 @@ const LearningresourcesSection = {
       {
         /* Defines the course title*/
         courseTitle: {
+          en: 'Circular economy for businesses',
+          uk: 'Циркулярна економіка для підприємств',
+          ro: 'Economia circulară pentru întreprinderi',
+          hy: 'Շրջանաձև տնտեսություն ձեռնարկությունների համար'
+        },
+        /* Defines the short description for the course */
+        shortDescription: {
+          en: 'The course covers the fundamentals of the circular economy (including strategies and business models), the benefits for businesses, and approaches to implementing and measuring circularity.',
+          uk: 'Курс охоплює основи циркулярної економіки (включно зі стратегіями та бізнес-моделями), переваги для підприємств, а також підходи до впровадження та оцінки циркулярності.',
+          ro: 'Cursul prezintă bazele economiei circulare (inclusiv strategiile și modelele de afaceri), beneficiile pentru întreprinderi și abordările privind implementarea și măsurarea circularității.',
+          hy: 'Դասընթացն ընդգրկում է շրջանաձև տնտեսության հիմունքները (ներառյալ ռազմավարություններն ու բիզնես մոդելները), ձեռնարկությունների համար դրա առավելությունները, ինչպես նաև շրջանաձևության ներդրման և չափման մոտեցումները։'
+        },
+        /* Translate the displayed language name here; the resource itself remains in English. */
+        language: { en: 'Ukrainian', uk: 'Українська', ro: 'Ucraineană', hy: 'Ուկրաիներեն' },
+        /* Specify the tool provider name here. Leave a translation as '' to keep showing the original English name. */
+        provider: {
+          en: 'UNIDO',
+          uk: 'ЮНІДО',
+          ro: 'UNIDO',
+          hy: 'ՄԱԱԶԿ'
+        },
+        /* Course links by language. Empty values use the English (en) URL. */
+        url: {
+          en: 'https://www.recpc.org/circular-economy-4-companies-online-course-en/',
+          uk: '',
+          ro: '',
+          hy: ''
+        },
+        /* Specify the button label for the course card. This is the text that appears on the button that opens the course URL. */
+        buttonLabel: { en: 'Open resource', uk: 'Відкрити ресурс', ro: 'Deschide resursa', hy: 'Բացել ռեսուրսը' },
+        /* Add a description of the course here keep it short and concise. This text appears in the "What is this?" section of the course card. */
+        aboutCourse: [
+          {
+            en: 'A structured, modular, self-paced e-learning course that explains how companies can transition to a circular economy. Tailored to the Ukrainian context, the course features practical examples from both Ukrainian and international companies. Through a combination of theory, case studies, and interactive exercises, participants will gain a clear understanding of circular economy principles, strategies, and business models.', 
+            uk: 'Структурований, модульний онлайн-курс пояснює, як компанії можуть перейти до циркулярної економіки. Курс адаптований до українських реалій і містить практичні приклади як з українських, так і з міжнародних компаній. Завдяки поєднанню теорії, конкретних прикладів і інтерактивних вправ учасники отримають чітке уявлення про принципи, стратегії та бізнес-моделі циркулярної економіки.',
+            ro: 'Un curs online structurat și modular, care poate fi parcurs în ritm propriu și explică modul în care companiile pot face tranziția către o economie circulară. Adaptat contextului ucrainean, cursul include exemple practice din companii ucrainene și internaționale. Printr-o combinație de teorie, studii de caz și exerciții interactive, participanții vor dobândi o înțelegere clară a principiilor, strategiilor și modelelor de afaceri ale economiei circulare.',
+            hy: 'Համակարգված, մոդուլային առցանց դասընթաց, որը կարելի է անցնել սեփական տեմպով և որը բացատրում է, թե ինչպես կարող են ձեռնարկություններն անցնել շրջանաձև տնտեսության։ Ուկրաինական համատեքստին հարմարեցված այս դասընթացը ներառում է գործնական օրինակներ ինչպես ուկրաինական, այնպես էլ միջազգային ձեռնարկություններից։ Տեսության, գործնական դեպքերի ուսումնասիրության և ինտերակտիվ վարժությունների համադրության միջոցով մասնակիցները հստակ պատկերացում կկազմեն շրջանաձև տնտեսության սկզբունքների, ռազմավարությունների և բիզնես մոդելների մասին։'
+          }
+        ],
+        /* Define the learning goals for the course */
+        learningGoals: [
+          { en: 'Build a strong foundation in circular economy concepts and their relevance for businesses', uk: 'Сформуєте міцну базу знань щодо концепцій циркулярної економіки та їхнього значення для бізнесу', ro: 'Dobândește cunoștințe solide despre conceptele economiei circulare și relevanța lor pentru întreprinderi', hy: 'Ձևավորել ամուր գիտելիքներ շրջանաձև տնտեսության հասկացությունների և ձեռնարկությունների համար դրանց նշանակության վերաբերյալ' },
+          { en: 'Learn how key circular economy strategies and business models can be applied in practice', uk: 'Дізнаєтеся, як ключові стратегії та бізнес-моделі циркулярної економіки можна застосовувати на практиці', ro: 'Află cum pot fi aplicate în practică principalele strategii și modele de afaceri ale economiei circulare', hy: 'Սովորել, թե ինչպես կարելի է գործնականում կիրառել շրջանաձև տնտեսության հիմնական ռազմավարություններն ու բիզնես մոդելները' },
+          { en: 'Develop the knowledge needed to implement and assess circular economy initiatives within a company', uk: 'Отримаєте знання, необхідні для впровадження та оцінювання ініціатив із циркулярної економіки для компанії', ro: 'Dobândește cunoștințele necesare pentru implementarea și evaluarea inițiativelor de economie circulară într-o companie', hy: 'Ձեռք բերել ձեռնարկությունում շրջանաձև տնտեսության նախաձեռնությունների ներդրման և գնահատման համար անհրաժեշտ գիտելիքներ' }
+        ],
+        /* Define the reasons why someone should take this course. This text appears in the "Why should I take this course?" section of the course card.*/
+        whyTakeCourse: [
+          {
+            en: "This course will help you understand how circular economy principles can create value for your business. You will learn practical strategies and business models, explore real-world examples from Ukrainian and international companies, and gain the knowledge needed to start implementing circular economy practices in your organization.",
+            uk: 'Цей курс допоможе Вам зрозуміти, як принципи циркулярної економіки можуть створити додаткову цінність для Вашого бізнесу. Ви ознайомитеся з практичними стратегіями та бізнес-моделями, розглянете реальні приклади з досвіду українських та міжнародних компаній, а також отримаєте знання, необхідні для того, щоб почати впроваджувати практики циркулярної економіки у Вашій організації.',
+            ro: 'Acest curs te va ajuta să înțelegi cum principiile economiei circulare pot crea valoare pentru afacerea ta. Vei învăța strategii practice și modele de afaceri, vei explora exemple concrete din companii ucrainene și internaționale și vei dobândi cunoștințele necesare pentru a începe să implementezi practici de economie circulară în organizația ta.',
+            hy: 'Այս դասընթացը կօգնի Ձեզ հասկանալ, թե ինչպես կարող են շրջանաձև տնտեսության սկզբունքները արժեք ստեղծել Ձեր բիզնեսի համար։ Դուք կսովորեք գործնական ռազմավարություններ և բիզնես մոդելներ, կծանոթանաք ուկրաինական և միջազգային ձեռնարկությունների իրական օրինակներին և ձեռք կբերեք Ձեր կազմակերպությունում շրջանաձև տնտեսության գործելակերպերի ներդրումը սկսելու համար անհրաժեշտ գիտելիքները։'
+          }
+        ]
+      },
+      {
+        /* Defines the course title*/
+        courseTitle: {
           en: 'Circular Economy explained (video playlist)',
           uk: '',
           ro: '',
