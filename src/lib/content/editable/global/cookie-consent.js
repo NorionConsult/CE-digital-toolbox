@@ -2,6 +2,7 @@
   Edit this file for the cookie consent banner text.
   The banner controls optional Google Tag Manager / Google Analytics tracking.
   Analytics only starts after the visitor accepts analytics cookies.
+  Global floating button labels are edited together in buttons.js.
 */
 
 export const cookieConsent = {
@@ -28,20 +29,6 @@ export const cookieConsent = {
     uk: 'Відхилити необов’язкові файли cookie',
     ro: 'Respinge cookie-urile opționale',
     hy: 'Մերժել կամընտիր քուքիները'
-  },
-  //This is the name of the button to open the cookie settings pop-up//
-  settingsLabel: {
-    en: 'Cookie settings',
-    uk: 'Налаштування файлів cookie',
-    ro: 'Setări cookie-uri',
-    hy: 'Քուքիներ'
-  },
-  //This is the yellow button to the left side ogf the page//
-  backToTopLabel: {
-    en: 'Go to top',
-    uk: 'Перейти вгору',
-    ro: 'Mergi sus',
-    hy: 'Վերև'
   },
   privacyPolicyPrefix: {
     en: ' Read our ',

@@ -2,7 +2,9 @@
   import { page } from '$app/stores';
   import { base } from '$app/paths';
   import { onMount } from 'svelte';
+  import { buttonLabels } from '$lib/content/editable/global/buttons.js';
   import { cookieConsent } from '$lib/content/editable/global/cookie-consent.js';
+  import { contactPage } from '$lib/content/editable/pages/contact-page.js';
   import {
     ANALYTICS_CONSENT_CHANGED_EVENT,
     ANALYTICS_CONSENT_DENIED,
@@ -10,12 +12,14 @@
     denyAnalyticsConsent,
     getAnalyticsConsent,
     grantAnalyticsConsent,
-    isAnalyticsConsentChoice
+    isAnalyticsConsentChoice,
+    trackFormLinkClick
   } from '$lib/analytics.js';
   import {
     getLanguageFromPathname,
     localizeContent,
-    localizePath
+    localizePath,
+    translate
   } from '$lib/translation-helper.js';
 
   let visible = false;
@@ -24,6 +28,10 @@
 
   $: currentLanguage = getLanguageFromPathname($page.url.pathname, base);
   $: currentCookieConsent = localizeContent(cookieConsent, currentLanguage);
+  $: currentButtonLabels = localizeContent(buttonLabels, currentLanguage);
+  // Reuse the Contact form's translated URL and its English fallback.
+  $: certificateFormUrl = translate(contactPage.feedbackForm.url, currentLanguage);
+  $: certificateFormAvailable = Boolean(certificateFormUrl && certificateFormUrl !== '#');
   $: hasStoredChoice = isAnalyticsConsentChoice(consentStatus);
   $: statusText = consentStatus === ANALYTICS_CONSENT_GRANTED
     ? currentCookieConsent.statusAccepted
@@ -95,13 +103,35 @@
     </div>
   </section>
 {:else if hasStoredChoice}
-  <div class="floating-page-controls" aria-label={currentCookieConsent.settingsLabel}>
-    <button type="button" class="back-to-top-button" on:click={scrollToTop}>
-      {currentCookieConsent.backToTopLabel}
+  <div class="floating-page-controls">
+    <a
+      class="floating-page-button get-certificate-button"
+      href={certificateFormUrl || '#'}
+      target={certificateFormAvailable ? '_blank' : undefined}
+      rel={certificateFormAvailable ? 'noreferrer' : undefined}
+      aria-disabled={!certificateFormAvailable}
+      on:click={(event) => {
+        if (!certificateFormAvailable) {
+          event.preventDefault();
+          return;
+        }
+
+        trackFormLinkClick({
+          formType: 'feedback_and_contributions',
+          formTitle: currentButtonLabels.getCertificate,
+          linkUrl: certificateFormUrl
+        });
+      }}
+    >
+      {currentButtonLabels.getCertificate}
+    </a>
+
+    <button type="button" class="floating-page-button back-to-top-button" on:click={scrollToTop}>
+      {currentButtonLabels.backToTop}
     </button>
 
-    <button type="button" class="cookie-settings-button" on:click={openSettings}>
-      {currentCookieConsent.settingsLabel}
+    <button type="button" class="floating-page-button cookie-settings-button" on:click={openSettings}>
+      {currentButtonLabels.cookieSettings}
     </button>
   </div>
 {/if}
@@ -177,52 +207,67 @@
     right: 18px;
     bottom: 18px;
     left: 18px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
     gap: 16px;
     pointer-events: none;
   }
 
-  .floating-page-controls button {
-    pointer-events: auto;
-  }
-
-  .back-to-top-button,
-  .cookie-settings-button {
+  .floating-page-button {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    min-width: 96px;
+    width: max-content;
+    min-width: min(96px, 100%);
+    max-width: 100%;
     padding: 9px 12px;
     border: 0;
     border-radius: 999px;
+    background-color: var(--monitor-grey);
+    color: var(--dark);
+    opacity: 0.8;
+    font-family: inherit;
     font-size: 0.84rem;
     font-weight: 700;
+    line-height: 1.2;
+    text-align: center;
+    text-decoration: none;
+    white-space: normal;
+    overflow-wrap: anywhere;
     cursor: pointer;
+    pointer-events: auto;
     box-shadow: 0 8px 18px rgba(10, 46, 54, 0.16);
   }
 
   .back-to-top-button {
-    background-color: var(--yellow);
-    color: var(--dark);
+    justify-self: center;
   }
 
-  .back-to-top-button:hover,
-  .back-to-top-button:focus-visible {
-    background-color: var(--button-highlight);
-    color: var(--white);
+  .floating-page-button:hover,
+  .floating-page-button:focus-visible {
+    opacity: 1;
+  }
+
+  .floating-page-button:focus-visible {
+    outline: 2px solid var(--dark);
+    outline-offset: 3px;
   }
 
   .cookie-settings-button {
-    margin-left: auto;
+    justify-self: end;
     background-color: var(--blue);
     color: var(--white);
   }
 
-  .cookie-settings-button:hover,
-  .cookie-settings-button:focus-visible {
-    background-color: var(--button-highlight);
+  .get-certificate-button {
+    justify-self: start;
+    background-color: var(--yellow);
+    color: var(--blue);
+  }
+
+  .get-certificate-button[aria-disabled='true'] {
+    cursor: default;
   }
 
   @media (max-width: 980px) {
@@ -244,14 +289,14 @@
       right: 14px;
       bottom: 14px;
       left: 14px;
-      align-items: flex-end;
+      gap: 8px;
     }
+  }
 
-    .back-to-top-button,
-    .cookie-settings-button {
-      max-width: min(46vw, 180px);
-      white-space: normal;
-      line-height: 1.2;
+  @media (max-width: 480px) {
+    .floating-page-button {
+      padding: 9px 6px;
+      font-size: 0.75rem;
     }
   }
 </style>
