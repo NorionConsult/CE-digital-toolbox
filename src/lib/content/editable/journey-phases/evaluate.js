@@ -12,7 +12,7 @@ const phaseCard = {
   number: '04',
   slug: 'evaluate',
   shortName: { en: 'Phase 4', uk: 'Етап 4', ro: 'Etapa 4', hy: 'Փուլ 4' },
-  title: { en: 'Evaluate', uk: 'Пріоритизація', ro: 'Evaluează', hy: 'Գնահատել' },
+  title: { en: 'Evaluate', uk: 'Пріоритизація', ro: 'Prioritizează', hy: 'Գնահատել' },
   colourClass: 'phase-card-blue',
   description: {
     en: 'Brings tools which support the transformation from linear to circular business models and the identification of risks, relevant barriers, and potential gains.',

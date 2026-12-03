@@ -101,8 +101,8 @@
       number: '4',
       panelSide: 'right',
       edgePhase: false,
-      phaseName: { en: 'Evaluate', uk: 'Пріоритизація', ro: 'Analizează', hy: 'Գնահատել' },
-      formerLabel: { en: 'Evaluate what can work', uk: 'Оцініть, що може спрацювати', ro: 'Analizează ce poate funcționa', hy: 'Գնահատեք, թե ինչը կարող է աշխատել' },
+      phaseName: { en: 'Evaluate', uk: 'Пріоритизація', ro: 'Prioritizează', hy: 'Գնահատել' },
+      formerLabel: { en: 'Evaluate what can work', uk: 'Оцініть, що може спрацювати', ro: 'Prioritizează ce poate funcționa', hy: 'Գնահատեք, թե ինչը կարող է աշխատել' },
       shortDescription: { en: 'Review and prioritize Circular Economy options', uk: 'Розгляд і пріоритизація рішень із циркулярної економіки', ro: 'Revizuiește și prioritizează opțiunile de economie circulară', hy: 'Վերանայեք եւ առաջնահերթեցրեք շրջանաձեւ տնտեսության տարբերակները' },
       popUpText: {
         en: 'If you have identified possible circular options, but need to compare their feasibility, risks, barriers, opportunities, and potential benefits, then this phase is relevant for you. This phase helps you test whether your opportunities make sense strategically, technically, operationally, and financially before investing more time and resources.',
@@ -111,7 +111,7 @@
         hy: 'Եթե գտել եք հնարավոր շրջանաձեւ տարբերակներ, բայց պետք է համեմատել դրանց իրագործելիությունը, ռիսկերը, խոչընդոտները, հնարավորությունները եւ հնարավոր օգուտները, այս փուլը ձեզ համար է։ Այն օգնում է ստուգել՝ արդյոք ձեր հնարավորությունները ռազմավարական, տեխնիկական, գործառնական եւ ֆինանսական տեսանկյունից իմաստ ունեն, նախքան ավելի շատ ժամանակ եւ ռեսուրսներ ներդնելը։'
       },
       icon: '/icons/phase-icons/icon-evaluate.png',
-      iconAlt: { en: 'Evaluate phase icon', uk: 'Іконка фази Оцінка потенціалу', ro: 'Pictograma fazei Analizează', hy: 'Վերլուծել փուլի պատկերակ' },
+      iconAlt: { en: 'Evaluate phase icon', uk: 'Іконка фази Оцінка потенціалу', ro: 'Pictograma fazei Prioritizează', hy: 'Վերլուծել փուլի պատկերակ' },
       href: '/journey-phases/evaluate/'
     },
     {

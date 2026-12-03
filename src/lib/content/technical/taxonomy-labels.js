@@ -31,7 +31,7 @@ const taxonomyLabels = {
     Evaluate: {
       en: 'Evaluate',
       uk: 'Пріоритизація',
-      ro: 'Analiză',
+      ro: 'Prioritizează',
       hy: 'Գնահատել'
     },
     Implement: {
