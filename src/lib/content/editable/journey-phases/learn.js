@@ -187,7 +187,7 @@ const LearningresourcesSection = {
         /* Course links by language. Empty values use the English (en) URL. */
         url: {
           en: 'https://www.recpc.org/circular-economy-4-companies-online-course-en/',
-          uk: '',
+          uk: 'https://www.recpc.org/circular-economy-4-companies-online-course/',
           ro: '',
           hy: ''
         },
