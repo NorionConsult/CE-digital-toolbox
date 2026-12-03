@@ -6616,6 +6616,7 @@ const toolCatalogue = [
         ro: "Un curs de e-learning structurat, modular și auto-ritmat care explică modul în care companiile pot trece la o economie circulară. Adaptat contextului ucrainean, cursul prezintă exemple practice atât din companii ucrainene, cât și internaționale.|| Printr-o combinație de teorie, studii de caz și exerciții interactive, participanții vor dobândi o înțelegere clară a principiilor, strategiilor și modelelor de afaceri ale economiei circulare.",
         hy: "Կառուցված, մոդուլային, ինքնուրույն էլեկտրոնային ուսուցման դասընթաց, որը բացատրում է, թե ինչպես կարող են ընկերությունները անցնել շրջանաձև տնտեսության: Դասընթացը հարմարեցված է Ուկրաինայի համատեքստին և պարունակում է գործնական օրինակներ ինչպես ուկրաինական, այնպես էլ միջազգային ընկերություններից:|| Թեորիայի, դեպքերի ուսումնասիրությունների և ինտերակտիվ վարժությունների համադրությամբ մասնակիցները կստանան շրջանաձև տնտեսության սկզբունքների, ռազմավարությունների և բիզնես մոդելների հստակ պատկերացում:"
     },
+    journeyPhases: ['Learn'],
     sector: 'Cross-sector',
     effort: 'Low',
     language: 'English, Ukrainian',
