@@ -119,7 +119,7 @@
         {#each detailRows as row}
           <section class="resource-detail-item">
             <h3>{row[0]}</h3>
-            <p>{row[1]}</p>
+            <RichText text={row[1]} />
           </section>
         {/each}
       </div>

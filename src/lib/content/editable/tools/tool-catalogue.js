@@ -18,14 +18,22 @@
 	  Normalization, filter lists and display cleanup are handled in
 	  src/lib/content/technical/tool-catalogue-utils.js. Editors should not edit that file.
 
+	  TOOL LINKS BY LANGUAGE:
+	  Each `toolLink` has `en`, `uk`, `ro` and `hy` URL slots.
+	  Keep the shared/default URL in `en`. Add a language-specific URL in the
+	  matching slot, or leave it as '' to use the English URL automatically.
+	  The language slots apply to web pages and downloadable files alike.
+
 	  TOOL BUTTON TEXT:
-	  Editors only need to update `toolLink`. If the link ends in a downloadable
+	  Editors only need to update `toolLink`. If the selected language's link ends in a downloadable
 	  file type such as .pdf, .docx, .pptx, .xlsx, .csv or .zip, the tool page
 	  button automatically says "Download tool". Other links say "Open tool".
 
-	  TOOL ABOUT TEXT:
-	  In `about`, add links like this: [visible link text](https://example.com).
+	  TOOL ABOUT AND DETAIL TEXT:
+	  In `about`, `timeRequired`, `preparationNeeded`, `output` and `bestFor`,
+	  add links like this: [visible link text](https://example.com).
 	  To make a paragraph break inside one text field, write || between paragraphs.
+	  To make bullet points, write - Item one || - Item two.
 	  You can also use an array of strings if you prefer one paragraph per line.
 
 	  TRANSLATED TOOL TEXT:
@@ -34,7 +42,7 @@
 	  language objects with `en`, `uk`, `ro` and `hy`. English is the fallback.
 	  Titles and provider names have blank translation slots ready to fill in.
 	  Leave a slot as '' to show the original English name in that language.
-	  Keep ids, slugs, tool links and taxonomy/filter values stable.
+	  Keep ids, slugs and taxonomy/filter values stable.
 	*/
 
 import { buildToolCatalogue } from '../../technical/tool-catalogue-utils.js';
@@ -124,8 +132,15 @@ const toolCatalogue = [
       ro: "Platforma online",
       hy: "Առցանց հարթակ"
     },
-    /* toolLink is the URL to the tool page or downloadable file. The button text is automatic: downloadable file links show "Download tool"; other links show "Open tool". */
-    toolLink: 'https://smeclimatehub.org/report-your-progress/'
+    /* toolLink contains URLs by website language. Empty uk/ro/hy slots use en.
+       The selected URL controls the button text: direct file links show
+       "Download tool"; other links show "Open tool". */
+    toolLink: {
+      en: 'https://smeclimatehub.org/report-your-progress/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-003',
@@ -197,8 +212,12 @@ const toolCatalogue = [
       ro: "PDF",
       hy: "PDF"
     },
-    toolLink:
-      'https://content.ellenmacarthurfoundation.org/web/753ec75d78ad3222/circulytics-indicators/?viewType=grid'
+    toolLink: {
+      en: 'https://content.ellenmacarthurfoundation.org/web/753ec75d78ad3222/circulytics-indicators/?viewType=grid',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-005',
@@ -271,7 +290,12 @@ const toolCatalogue = [
       ro: "Platforma online",
       hy: "Առցանց հարթակ"
     },
-    toolLink: 'https://smeclimatehub.org/build-a-climate-action-plan/'
+    toolLink: {
+      en: 'https://smeclimatehub.org/build-a-climate-action-plan/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-006',
@@ -344,7 +368,12 @@ const toolCatalogue = [
       ro: "Consiliu de colaborare online (Miro)",
       hy: "Առցանց համագործակցային խորհուրդ (Miro)"
     },
-    toolLink: 'https://miro.com/templates/roadmap-to-circular-business/'
+    toolLink: {
+      en: 'https://miro.com/templates/roadmap-to-circular-business/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-007',
@@ -411,8 +440,12 @@ const toolCatalogue = [
       ro: "Power point",
       hy: "Powerpoint"
     },
-    toolLink:
-      'https://teknologiateollisuus.fi/wp-content/uploads/2024/08/CE2018_Business-model-canvas_v1-0.pptx'
+    toolLink: {
+      en: 'https://teknologiateollisuus.fi/wp-content/uploads/2024/08/CE2018_Business-model-canvas_v1-0.pptx',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-008',
@@ -481,7 +514,12 @@ const toolCatalogue = [
       ro: "Fie placa Miro online, fie PDF, dacă este tipărit.",
       hy: "Կամ առցանց Miro տախտակ կամ PDF, եթե տպագրված է։"
     },
-    toolLink: 'https://miro.com/strategic-planning/swot-analysis/'
+    toolLink: {
+      en: 'https://miro.com/strategic-planning/swot-analysis/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-009',
@@ -548,7 +586,12 @@ const toolCatalogue = [
       ro: "Instrument digital",
       hy: "Թվային գործիք"
     },
-    toolLink: 'https://ctitool.com/'
+    toolLink: {
+      en: 'https://ctitool.com/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-010',
@@ -615,8 +658,12 @@ const toolCatalogue = [
       ro: "PDF",
       hy: "PDF"
     },
-    toolLink:
-      'https://circulareconomy.europa.eu/platform/sites/default/files/2025-02/Circular%2BBusiness%2BDevelopment%2BCanvas%2BPack%2B-%2BVersion%2B1%2C%2BJanuary%2B2025%2B-%2BThe%2BGood%2BTribe.pdf'
+    toolLink: {
+      en: 'https://circulareconomy.europa.eu/platform/sites/default/files/2025-02/Circular%2BBusiness%2BDevelopment%2BCanvas%2BPack%2B-%2BVersion%2B1%2C%2BJanuary%2B2025%2B-%2BThe%2BGood%2BTribe.pdf',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-011',
@@ -686,8 +733,12 @@ const toolCatalogue = [
       ro: "Excela",
       hy: "Excel"
     },
-    toolLink:
-      'https://businessmodellab.nl/dam/jcr:d91068cb-94f8-4c9d-8ac0-c76a45ae1256/tool_quickscan-circulair-businessmodel%20EN.xlsx'
+    toolLink: {
+      en: 'https://businessmodellab.nl/dam/jcr:d91068cb-94f8-4c9d-8ac0-c76a45ae1256/tool_quickscan-circulair-businessmodel%20EN.xlsx',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-012',
@@ -758,7 +809,12 @@ const toolCatalogue = [
       ro: "Instrument digital",
       hy: "Թվային գործիք"
     },
-    toolLink: 'https://www.positiongreen.com/drive-business-value/roi-calculator/'
+    toolLink: {
+      en: 'https://www.positiongreen.com/drive-business-value/roi-calculator/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-013',
@@ -828,7 +884,12 @@ const toolCatalogue = [
       ro: "carduri de atelier, PDF",
       hy: "սեմինարի քարտեր, PDF"
     },
-    toolLink: 'https://circitnord.com/wp-content/uploads/2020/04/T02_Circular-Economy-Trends-Cards_CC.pdf'
+    toolLink: {
+      en: 'https://circitnord.com/wp-content/uploads/2020/04/T02_Circular-Economy-Trends-Cards_CC.pdf',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-014',
@@ -899,7 +960,12 @@ const toolCatalogue = [
       ro: "Instrument digital",
       hy: "Թվային գործիք"
     },
-    toolLink: 'https://www.ideal-co.nl/pathfinder/'
+    toolLink: {
+      en: 'https://www.ideal-co.nl/pathfinder/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-015',
@@ -964,7 +1030,12 @@ const toolCatalogue = [
       ro: "Miro tablă sau imprimă",
       hy: "Miro տախտակ կամ տպեք"
     },
-    toolLink: 'https://ddc.dk/wp-content/uploads/2020/10/Circular_strategies_wheel_canvas.pdf'
+    toolLink: {
+      en: 'https://ddc.dk/wp-content/uploads/2020/10/Circular_strategies_wheel_canvas.pdf',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-017',
@@ -1033,7 +1104,12 @@ const toolCatalogue = [
       ro: "Instrument digital",
       hy: "Թվային գործիք"
     },
-    toolLink: 'https://up2circ.eu/up2circ-assessment/#gf_9'
+    toolLink: {
+      en: 'https://up2circ.eu/up2circ-assessment/#gf_9',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-018',
@@ -1101,7 +1177,12 @@ const toolCatalogue = [
       ro: "PDF",
       hy: "PDF"
     },
-    toolLink: 'https://ellenmacarthurfoundation.org/smart-material-choices'
+    toolLink: {
+      en: 'https://ellenmacarthurfoundation.org/smart-material-choices',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-019',
@@ -1169,7 +1250,12 @@ const toolCatalogue = [
       ro: "Instrument digital",
       hy: "Թվային գործիք"
     },
-    toolLink: 'https://igosolution.org/'
+    toolLink: {
+      en: 'https://igosolution.org/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-020',
@@ -1239,7 +1325,12 @@ const toolCatalogue = [
       ro: "Imprima",
       hy: "Տպել"
     },
-    toolLink: 'https://ready2loop.org/en/981/Material+Flow+Analysis+%28MFA%29'
+    toolLink: {
+      en: 'https://ready2loop.org/en/981/Material+Flow+Analysis+%28MFA%29',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-021',
@@ -1307,7 +1398,12 @@ const toolCatalogue = [
       ro: "Instrument digital",
       hy: "Թվային գործիք"
     },
-    toolLink: 'https://www.stan2web.net/download%20files/software/STAN-2-7-101-EN.zip'
+    toolLink: {
+      en: 'https://www.stan2web.net/download%20files/software/STAN-2-7-101-EN.zip',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-022',
@@ -1376,7 +1472,12 @@ const toolCatalogue = [
       ro: "Platformă digitală cu baze de date",
       hy: "Թվային հարթակ տվյալների բազաներով"
     },
-    toolLink: 'https://scp-hat.org/module-2-scp-hotspots/'
+    toolLink: {
+      en: 'https://scp-hat.org/module-2-scp-hotspots/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-023',
@@ -1445,7 +1546,12 @@ const toolCatalogue = [
       ro: "Instrument digital",
       hy: "Թվային գործիք"
     },
-    toolLink: 'https://footprintcalc.org/'
+    toolLink: {
+      en: 'https://footprintcalc.org/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-024',
@@ -1514,8 +1620,12 @@ const toolCatalogue = [
       ro: "PDF",
       hy: "PDF"
     },
-    toolLink:
-      'https://www.ri.se/sites/default/files/2023-09/Future%20Adaptive%20Design_Guide_2023-1.pdf'
+    toolLink: {
+      en: 'https://www.ri.se/sites/default/files/2023-09/Future%20Adaptive%20Design_Guide_2023-1.pdf',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   /**{
     id: 'resource-025',
@@ -1643,8 +1753,12 @@ const toolCatalogue = [
       ro: "Platforma online",
       hy: "Առցանց հարթակ"
     },
-    toolLink:
-      'https://businessmodellab.nl/en/tools/circular-loop-designer'
+    toolLink: {
+      en: 'https://businessmodellab.nl/en/tools/circular-loop-designer',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-027',
@@ -1710,8 +1824,12 @@ const toolCatalogue = [
       ro: "Joc online",
       hy: "Առցանց խաղ"
     },
-    toolLink:
-      'https://ecoceo.vito.be/en/ecoceo-game'
+    toolLink: {
+      en: 'https://ecoceo.vito.be/en/ecoceo-game',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-028',
@@ -1777,7 +1895,12 @@ const toolCatalogue = [
       ro: "Software",
       hy: "Ծրագրային ապահովում"
     },
-    toolLink: 'https://www.openlca.org/download/'
+    toolLink: {
+      en: 'https://www.openlca.org/download/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-030',
@@ -1843,7 +1966,12 @@ const toolCatalogue = [
       ro: "Instrument digital",
       hy: "Թվային գործիք"
     },
-    toolLink: 'https://ecodesign.bpf.co.uk/search'
+    toolLink: {
+      en: 'https://ecodesign.bpf.co.uk/search',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-031',
@@ -1909,7 +2037,12 @@ const toolCatalogue = [
       ro: "Instrument digital",
       hy: "Թվային գործիք"
     },
-    toolLink: 'https://the-recycling-partnership.us.auth0.com/login?state=hKFo2SBORzZKZGtWTkJxSTZBVlp0LUcwT2lGM2JXbExKRlpZeaFupWxvZ2luo3RpZNkgc0pMVGlWOFdJY3hTZXNjV1lsTk5sMUFJTmduM3NZaGWjY2lk2SBlVnQ0U2lzc0VTUHpGbXBoa0ptSzh0NTBScnRrc21ocA&client=eVt4SissESPzFmphkJmK8t50Rrtksmhp&protocol=oauth2&scope=openid%20profile%20email&response_type=id_token&redirect_uri=https%3A%2F%2Fapi.packaging.recyclingpartnership.org%2Fauth%2Fcallback&response_mode=form_post&nonce=xWgTW6dMeXdwqfpT4dbri4fe-c0e51XbvGYpeyvE5L8'
+    toolLink: {
+      en: 'https://the-recycling-partnership.us.auth0.com/login?state=hKFo2SBORzZKZGtWTkJxSTZBVlp0LUcwT2lGM2JXbExKRlpZeaFupWxvZ2luo3RpZNkgc0pMVGlWOFdJY3hTZXNjV1lsTk5sMUFJTmduM3NZaGWjY2lk2SBlVnQ0U2lzc0VTUHpGbXBoa0ptSzh0NTBScnRrc21ocA&client=eVt4SissESPzFmphkJmK8t50Rrtksmhp&protocol=oauth2&scope=openid%20profile%20email&response_type=id_token&redirect_uri=https%3A%2F%2Fapi.packaging.recyclingpartnership.org%2Fauth%2Fcallback&response_mode=form_post&nonce=xWgTW6dMeXdwqfpT4dbri4fe-c0e51XbvGYpeyvE5L8',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-033',
@@ -1975,7 +2108,12 @@ const toolCatalogue = [
       ro: "Instrument de analiză online",
       hy: "Առցանց վերլուծության գործիք"
     },
-    toolLink: 'https://tool.recyclass.eu/en/plastics/tool/#step-1'
+    toolLink: {
+      en: 'https://tool.recyclass.eu/en/plastics/tool/#step-1',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-034',
@@ -2045,7 +2183,12 @@ const toolCatalogue = [
       ro: "Instrument digital",
       hy: "Թվային գործիք"
     },
-    toolLink: 'https://www.greenkey.global/green-key-toolbox-1'
+    toolLink: {
+      en: 'https://www.greenkey.global/green-key-toolbox-1',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-035',
@@ -2115,7 +2258,12 @@ const toolCatalogue = [
       ro: "Șablon Excel",
       hy: "Excel ձևանմուշ"
     },
-    toolLink: 'https://sustainablehospitalityalliance.org/resource/hotel-carbon-measurement-initiative/'
+    toolLink: {
+      en: 'https://sustainablehospitalityalliance.org/resource/hotel-carbon-measurement-initiative/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-036',
@@ -2185,7 +2333,12 @@ const toolCatalogue = [
       ro: "Instrument digital",
       hy: "Թվային գործիք"
     },
-    toolLink: 'https://crossretour.eu/cross-re-tour-aat-tool/'
+    toolLink: {
+      en: 'https://crossretour.eu/cross-re-tour-aat-tool/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-037',
@@ -2255,7 +2408,12 @@ const toolCatalogue = [
       ro: "Instrument digital",
       hy: "Թվային գործիք"
     },
-    toolLink: 'https://www.incircle-kp.eu/self-assessment/'
+    toolLink: {
+      en: 'https://www.incircle-kp.eu/self-assessment/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-041',
@@ -2325,7 +2483,12 @@ const toolCatalogue = [
       ro: "Instrument digital",
       hy: "Թվային գործիք"
     },
-    toolLink: 'https://bregroup.com/products/smartwaste/assessment-tool'
+    toolLink: {
+      en: 'https://bregroup.com/products/smartwaste/assessment-tool',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-042',
@@ -2395,7 +2558,12 @@ const toolCatalogue = [
       ro: "Cadru, cursuri elearning și manuale",
       hy: "Շրջանակային, elearning դասընթացներ և ձեռնարկներ"
     },
-    toolLink: 'https://green-forum.ec.europa.eu/green-business/levels/quick-introduction-levels_en'
+    toolLink: {
+      en: 'https://green-forum.ec.europa.eu/green-business/levels/quick-introduction-levels_en',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-043',
@@ -2465,7 +2633,12 @@ const toolCatalogue = [
       ro: "Instrument digital",
       hy: "Թվային գործիք"
     },
-    toolLink: 'https://calculator.farmcarbontoolkit.org.uk/'
+    toolLink: {
+      en: 'https://calculator.farmcarbontoolkit.org.uk/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-044',
@@ -2535,7 +2708,12 @@ const toolCatalogue = [
       ro: "Chestionar",
       hy: "Հարցաթերթիկ"
     },
-    toolLink: 'https://circulareconomyforfood.eu/en/food-circularity-check/'
+    toolLink: {
+      en: 'https://circulareconomyforfood.eu/en/food-circularity-check/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-045',
@@ -2605,7 +2783,12 @@ const toolCatalogue = [
       ro: "Instrument digital",
       hy: "Թվային գործիք"
     },
-    toolLink: 'https://circulartoolkit.org/'
+    toolLink: {
+      en: 'https://circulartoolkit.org/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-046',
@@ -2675,7 +2858,12 @@ const toolCatalogue = [
       ro: "Instrument digital",
       hy: "Թվային գործիք"
     },
-    toolLink: 'https://www.wrap.ngo/resources/tool/food-loss-and-waste-data-capture-sheet'
+    toolLink: {
+      en: 'https://www.wrap.ngo/resources/tool/food-loss-and-waste-data-capture-sheet',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-047',
@@ -2745,7 +2933,12 @@ const toolCatalogue = [
       ro: "Instrument digital",
       hy: "Թվային գործիք"
     },
-    toolLink: 'https://thecirculartoolbox.com/html/the-circular-toolbox-is-a-step-by-step-guide-for-apparel-brands-to-design-and-launch-a-rental-or-resale-pilot-in-10-months-the-toolbox-provides-resources-to-accompany-you-along-your-circular-innovation-journey-5ici.html'
+    toolLink: {
+      en: 'https://thecirculartoolbox.com/html/the-circular-toolbox-is-a-step-by-step-guide-for-apparel-brands-to-design-and-launch-a-rental-or-resale-pilot-in-10-months-the-toolbox-provides-resources-to-accompany-you-along-your-circular-innovation-journey-5ici.html',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-048',
@@ -2815,7 +3008,12 @@ const toolCatalogue = [
       ro: "Instrument digital",
       hy: "Թվային գործիք"
     },
-    toolLink: 'https://www.rehubs.eu/_files/ugd/e3cc3f_7d307d9d9c084c82b5b23ee5ebbbd493.pdf'
+    toolLink: {
+      en: 'https://www.rehubs.eu/_files/ugd/e3cc3f_7d307d9d9c084c82b5b23ee5ebbbd493.pdf',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-049',
@@ -2885,7 +3083,12 @@ const toolCatalogue = [
       ro: "Instrument digital",
       hy: "Թվային գործիք"
     },
-    toolLink: 'https://www.fibretrace.io/'
+    toolLink: {
+      en: 'https://www.fibretrace.io/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-050',
@@ -2955,7 +3158,12 @@ const toolCatalogue = [
       ro: "Instrument digital",
       hy: "Թվային գործիք"
     },
-    toolLink: 'https://cascale.org/tools-programs/higg-index-tools/product-tools/'
+    toolLink: {
+      en: 'https://cascale.org/tools-programs/higg-index-tools/product-tools/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-051',
@@ -3024,7 +3232,12 @@ const toolCatalogue = [
       ro: "Șablon PDF",
       hy: "PDF ձևանմուշ"
     },
-    toolLink: 'https://www.smartsheet.com/sites/default/files/2024-09/IC-PDCA-Form-Template-12190_PDF.pdf'
+    toolLink: {
+      en: 'https://www.smartsheet.com/sites/default/files/2024-09/IC-PDCA-Form-Template-12190_PDF.pdf',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-052',
@@ -3093,7 +3306,12 @@ const toolCatalogue = [
       ro: "Instrument digital",
       hy: "Թվային գործիք"
     },
-    toolLink: 'https://circulab.com/toolbox-circular-economy/'
+    toolLink: {
+      en: 'https://circulab.com/toolbox-circular-economy/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-053',
@@ -3162,7 +3380,12 @@ const toolCatalogue = [
       ro: "Tablă de colaborare online (șablon Miro)",
       hy: "Առցանց համագործակցային գրատախտակ (Miro կաղապար)"
     },
-    toolLink: 'https://miro.com/templates/circular-businessdevelopment-canvaspack/'
+    toolLink: {
+      en: 'https://miro.com/templates/circular-businessdevelopment-canvaspack/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-056',
@@ -3231,7 +3454,12 @@ const toolCatalogue = [
       ro: "Imprima",
       hy: "Տպել"
     },
-    toolLink: '/tools/Tool-Shortlisting-your-priority-options.pdf'
+    toolLink: {
+      en: '/tools/Tool-Shortlisting-your-priority-options.pdf',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-057',
@@ -3300,7 +3528,12 @@ const toolCatalogue = [
       ro: "Exerciții PDF / fișă de lucru imprimabilă",
       hy: "PDF վարժություններ / տպագրվող աշխատաթերթ"
     },
-    toolLink: 'https://www.nordicinnovation.org/sites/default/files/documents/2021/Nordic%20Circular%20Economy%20Playbook%20-%20Business%20Model%20Development%20Toolkit.pdf'
+    toolLink: {
+      en: 'https://www.nordicinnovation.org/sites/default/files/documents/2021/Nordic%20Circular%20Economy%20Playbook%20-%20Business%20Model%20Development%20Toolkit.pdf',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-058',
@@ -3369,7 +3602,12 @@ const toolCatalogue = [
       ro: "Imprima",
       hy: "Տպել"
     },
-    toolLink: '/tools/Tool-Product%20Design%20Audit%20Map.pdf'
+    toolLink: {
+      en: '/tools/Tool-Product%20Design%20Audit%20Map.pdf',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-059',
@@ -3438,7 +3676,12 @@ const toolCatalogue = [
       ro: "Imprima",
       hy: "Տպել"
     },
-    toolLink: 'https://universaldesignguide.com/method/how-might-we/'
+    toolLink: {
+      en: 'https://universaldesignguide.com/method/how-might-we/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-060',
@@ -3507,7 +3750,12 @@ const toolCatalogue = [
       ro: "Imprima",
       hy: "Տպել"
     },
-    toolLink: 'https://www.designkit.org/methods/30.html'
+    toolLink: {
+      en: 'https://www.designkit.org/methods/30.html',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-061',
@@ -3576,7 +3824,12 @@ const toolCatalogue = [
       ro: "Imprima",
       hy: "Տպել"
     },
-    toolLink: 'https://www.designkit.org/methods/create-a-concept.html'
+    toolLink: {
+      en: 'https://www.designkit.org/methods/create-a-concept.html',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-062',
@@ -3645,7 +3898,12 @@ const toolCatalogue = [
       ro: "Șablon de atelier imprimabil",
       hy: "Արտադրական սեմինարի ձևանմուշ"
     },
-    toolLink: 'https://www.ellenmacarthurfoundation.org/product-redesign-workshop'
+    toolLink: {
+      en: 'https://www.ellenmacarthurfoundation.org/product-redesign-workshop',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-063',
@@ -3714,7 +3972,12 @@ const toolCatalogue = [
       ro: "Cutie de instrumente",
       hy: "Գործիքների տուփ"
     },
-    toolLink: 'https://circulardesign.tools/'
+    toolLink: {
+      en: 'https://circulardesign.tools/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-065',
@@ -3784,7 +4047,12 @@ const toolCatalogue = [
       ro: "Baza de date online",
       hy: "Առցանց տվյալների բազա"
     },
-    toolLink: 'https://airtable.com/appHr39OzGJywew0j/shr8Ngc3JEAGtGSDy/tbl7pBGFWDXP01FmS/viw5GB3B8Q1fqkDZQ'
+    toolLink: {
+      en: 'https://airtable.com/appHr39OzGJywew0j/shr8Ngc3JEAGtGSDy/tbl7pBGFWDXP01FmS/viw5GB3B8Q1fqkDZQ',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-066',
@@ -3854,7 +4122,12 @@ const toolCatalogue = [
       ro: "Platformă software ca serviciu (SaaS).",
       hy: "Ծրագրային ապահովումը որպես ծառայություն (SaaS) հարթակ"
     },
-    toolLink: 'https://www.carbonfact.com/digital-product-passport-software'
+    toolLink: {
+      en: 'https://www.carbonfact.com/digital-product-passport-software',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-067',
@@ -3920,7 +4193,12 @@ const toolCatalogue = [
       ro: "Modul online",
       hy: "Առցանց մոդուլ"
     },
-    toolLink: 'https://youcontrol.com.ua/esg-for-business/'
+    toolLink: {
+      en: 'https://youcontrol.com.ua/esg-for-business/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-068',
@@ -3986,7 +4264,12 @@ const toolCatalogue = [
       ro: "Acces la platformă online și la Interfața de programare a aplicațiilor (API).",
       hy: "Առցանց հարթակ և հավելվածների ծրագրավորման ինտերֆեյսի (API) հասանելիություն"
     },
-    toolLink: 'https://esg.saveecobot.com/'
+    toolLink: {
+      en: 'https://esg.saveecobot.com/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-069',
@@ -4052,7 +4335,12 @@ const toolCatalogue = [
       ro: "Aplicație mobilă și cont web",
       hy: "Բջջային հավելված և վեբ հաշիվ"
     },
-    toolLink: 'https://recycle-app.com/'
+    toolLink: {
+      en: 'https://recycle-app.com/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-070',
@@ -4118,7 +4406,12 @@ const toolCatalogue = [
       ro: "Centru fizic plus site web cu reguli și ghiduri de sortare",
       hy: "Ֆիզիկական հանգույց գումարած կայք՝ տեսակավորման կանոններով և ուղեցույցներով"
     },
-    toolLink: 'https://zerowastekharkiv.org.ua/ecohub'
+    toolLink: {
+      en: 'https://zerowastekharkiv.org.ua/ecohub',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-071',
@@ -4188,7 +4481,12 @@ const toolCatalogue = [
       ro: "Site-uri fizice",
       hy: "Ֆիզիկական կայքեր"
     },
-    toolLink: 'https://zerowastekharkiv.org.ua/'
+    toolLink: {
+      en: 'https://zerowastekharkiv.org.ua/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-073',
@@ -4254,7 +4552,12 @@ const toolCatalogue = [
       ro: "Hartă interactivă online cu ghid de sortare",
       hy: "Ինտերակտիվ առցանց քարտեզ՝ տեսակավորման ուղեցույցով"
     },
-    toolLink: 'https://recyclingpoints.org/'
+    toolLink: {
+      en: 'https://recyclingpoints.org/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-074',
@@ -4324,7 +4627,12 @@ const toolCatalogue = [
       ro: "Calculator online plus recomandări metodologice PDF",
       hy: "Առցանց հաշվիչ գումարած PDF մեթոդաբանական առաջարկություններ"
     },
-    toolLink: 'https://ustcoalition.com.ua/online-instruments'
+    toolLink: {
+      en: 'https://ustcoalition.com.ua/online-instruments',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-075',
@@ -4390,7 +4698,12 @@ const toolCatalogue = [
       ro: "PDF, publicat prin Google Drive",
       hy: "PDF, հրապարակված Google Drive-ի միջոցով"
     },
-    toolLink: 'https://drive.google.com/file/d/1gPIz3KfLrAf--tc9tM4gbL2u2VfKBggH/view'
+    toolLink: {
+      en: 'https://drive.google.com/file/d/1gPIz3KfLrAf--tc9tM4gbL2u2VfKBggH/view',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-076',
@@ -4456,7 +4769,12 @@ const toolCatalogue = [
       ro: "Setul de instrumente PDF",
       hy: "PDF գործիքակազմ"
     },
-    toolLink: 'https://circulup.am/resources'
+    toolLink: {
+      en: 'https://circulup.am/resources',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-077',
@@ -4522,7 +4840,12 @@ const toolCatalogue = [
       ro: "Servicii la sol; înregistrare prin telefon/e-mail",
       hy: "Տեղի ծառայություն; հեռախոս / էլփոստի գրանցում"
     },
-    toolLink: 'https://issdngo.com/en/start-sorting'
+    toolLink: {
+      en: 'https://issdngo.com/en/start-sorting',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-078',
@@ -4588,7 +4911,12 @@ const toolCatalogue = [
       ro: "Curs de e-learning",
       hy: "Էլեկտրոնային ուսուցման դասընթաց"
     },
-    toolLink: 'https://ilearngreen.aua.am/'
+    toolLink: {
+      en: 'https://ilearngreen.aua.am/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-079',
@@ -4658,7 +4986,12 @@ const toolCatalogue = [
       ro: "Ghiduri PDF și cursuri de formare",
       hy: "PDF ուղեցույցներ և վերապատրաստման դասընթացներ"
     },
-    toolLink: 'https://mershenq.am/en/publications/guidelines'
+    toolLink: {
+      en: 'https://mershenq.am/en/publications/guidelines',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-080',
@@ -4724,7 +5057,12 @@ const toolCatalogue = [
       ro: "Setul de instrumente PDF",
       hy: "PDF գործիքակազմ"
     },
-    toolLink: 'https://recp.am/en/news/recp-materials'
+    toolLink: {
+      en: 'https://recp.am/en/news/recp-materials',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-081',
@@ -4790,7 +5128,12 @@ const toolCatalogue = [
       ro: "Cursuri online și evenimente de networking",
       hy: "Առցանց դասընթացներ և ցանցային միջոցառումներ"
     },
-    toolLink: 'https://sme.acba.am/hy/courses'
+    toolLink: {
+      en: 'https://sme.acba.am/hy/courses',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-082',
@@ -4856,7 +5199,12 @@ const toolCatalogue = [
       ro: "Instrument de analiză online",
       hy: "Առցանց վերլուծության գործիք"
     },
-    toolLink: 'https://tool.recyclass.eu/en/steel/tool/#step-1'
+    toolLink: {
+      en: 'https://tool.recyclass.eu/en/steel/tool/#step-1',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-083',
@@ -4922,7 +5270,12 @@ const toolCatalogue = [
       ro: "Instrument de analiză online",
       hy: "Առցանց վերլուծության գործիք"
     },
-    toolLink: 'https://tool.recyclass.eu/en/aluminium/tool/#step-1'
+    toolLink: {
+      en: 'https://tool.recyclass.eu/en/aluminium/tool/#step-1',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-084',
@@ -4994,7 +5347,12 @@ const toolCatalogue = [
       ro: "Instrument online interactiv",
       hy: "Ինտերակտիվ առցանց գործիք"
     },
-    toolLink: 'https://www.circulardesign.it/design-for-x/#Reuse'
+    toolLink: {
+      en: 'https://www.circulardesign.it/design-for-x/#Reuse',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-085',
@@ -5064,7 +5422,12 @@ const toolCatalogue = [
       ro: "Caiet de lucru PDF și instrumente pentru atelier",
       hy: "PDF աշխատանքային տետր և աշխատաժողովի գործիքներ"
     },
-    toolLink: 'https://backend.orbit.dtu.dk/ws/portalfiles/portal/81262011/PSS_Tool_Book.pdf'
+    toolLink: {
+      en: 'https://backend.orbit.dtu.dk/ws/portalfiles/portal/81262011/PSS_Tool_Book.pdf',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-086',
@@ -5136,7 +5499,12 @@ const toolCatalogue = [
       ro: "Fișă de lucru imprimabilă",
       hy: "Տպվող աշխատանքային թերթիկ"
     },
-    toolLink: 'https://eis.ee/wp-content/uploads/2025/09/circular-design-tool-4_value-chain-mapping_a2.pdf'
+    toolLink: {
+      en: 'https://eis.ee/wp-content/uploads/2025/09/circular-design-tool-4_value-chain-mapping_a2.pdf',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-087',
@@ -5208,7 +5576,12 @@ const toolCatalogue = [
       ro: "Fișă imprimabilă pentru planificarea interviurilor",
       hy: "Հարցազրույցների պլանավորման տպվող աշխատանքային թերթիկ"
     },
-    toolLink: 'https://eis.ee/wp-content/uploads/2025/09/circular-design-tool-6_user-interviews_a2.pdf'
+    toolLink: {
+      en: 'https://eis.ee/wp-content/uploads/2025/09/circular-design-tool-6_user-interviews_a2.pdf',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-088',
@@ -5281,7 +5654,12 @@ const toolCatalogue = [
       ro: "Evaluare online",
       hy: "Առցանց գնահատում"
     },
-    toolLink: 'https://www.cevaluator.be/'
+    toolLink: {
+      en: 'https://www.cevaluator.be/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-089',
@@ -5354,7 +5732,12 @@ const toolCatalogue = [
       ro: "Card de test imprimabil / fișă de lucru digitală",
       hy: "Տպվող թեստային քարտ / թվային աշխատանքային թերթիկ"
     },
-    toolLink: 'https://www.strategyzer.com/library/validate-your-ideas-with-the-test-card'
+    toolLink: {
+      en: 'https://www.strategyzer.com/library/validate-your-ideas-with-the-test-card',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-090',
@@ -5427,7 +5810,12 @@ const toolCatalogue = [
       ro: "Canvas de evaluare imprimabil",
       hy: "Տպվող գնահատման կտավ"
     },
-    toolLink: 'https://usercontent.one/wp/www.use2use.se/wp-content/uploads/2022/03/CircularDesignsEvaluationPack.pdf'
+    toolLink: {
+      en: 'https://usercontent.one/wp/www.use2use.se/wp-content/uploads/2022/03/CircularDesignsEvaluationPack.pdf',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-091',
@@ -5502,7 +5890,12 @@ const toolCatalogue = [
       ro: "Canvas imprimabil",
       hy: "Տպվող կտավ"
     },
-    toolLink: 'https://assets.ctfassets.net/a2tjr1gs85zs/7nITcohRhMxFY7aLd3KlH4/668c49380f237b3e326d996058355437/Circular_Piloting_Canvas.pdf'
+    toolLink: {
+      en: 'https://assets.ctfassets.net/a2tjr1gs85zs/7nITcohRhMxFY7aLd3KlH4/668c49380f237b3e326d996058355437/Circular_Piloting_Canvas.pdf',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-092',
@@ -5574,7 +5967,12 @@ const toolCatalogue = [
       ro: "Matrice de prioritizare imprimabilă",
       hy: "Տպվող առաջնահերթությունների մատրիցա"
     },
-    toolLink: 'https://eis.ee/wp-content/uploads/2025/09/circular-design-tool-11_prioritising-circular-solutions_a2.pdf'
+    toolLink: {
+      en: 'https://eis.ee/wp-content/uploads/2025/09/circular-design-tool-11_prioritising-circular-solutions_a2.pdf',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-093',
@@ -5642,7 +6040,12 @@ const toolCatalogue = [
       ro: "Instrument digital",
       hy: "Թվային գործիք"
     },
-    toolLink: 'https://e-circular.org/statistici/cautare-operatori-autorizatii/'
+    toolLink: {
+      en: 'https://e-circular.org/statistici/cautare-operatori-autorizatii/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-094',
@@ -5714,7 +6117,12 @@ const toolCatalogue = [
       ro: "PDF descărcabil",
       hy: "Ներբեռնվող PDF"
     },
-    toolLink: 'https://www.organicarmenia.bio/en/all-green/circular-economy'
+    toolLink: {
+      en: 'https://www.organicarmenia.bio/en/all-green/circular-economy',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-095',
@@ -5786,7 +6194,12 @@ const toolCatalogue = [
       ro: "Catalog digital de formare",
       hy: "Թվային ուսումնական կատալոգ"
     },
-    toolLink: 'https://www.organicarmenia.bio/en/all-green/trainings'
+    toolLink: {
+      en: 'https://www.organicarmenia.bio/en/all-green/trainings',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-096',
@@ -5859,7 +6272,12 @@ const toolCatalogue = [
       ro: "Canvas imprimabil pentru cartografierea părților interesate",
       hy: "Շահագրգիռ կողմերի քարտեզագրման տպվող կտավ"
     },
-    toolLink: 'https://circitnord.com/tools/stakeholder-value-mapping/'
+    toolLink: {
+      en: 'https://circitnord.com/tools/stakeholder-value-mapping/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-097',
@@ -5932,7 +6350,12 @@ const toolCatalogue = [
       ro: "Carduri imprimabile și ghid pentru atelier",
       hy: "Տպվող քարտեր և աշխատաժողովի ուղեցույց"
     },
-    toolLink: 'https://circitnord.com/tools/business-ecosystem-mapping/'
+    toolLink: {
+      en: 'https://circitnord.com/tools/business-ecosystem-mapping/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-098',
@@ -6005,7 +6428,12 @@ const toolCatalogue = [
       ro: "Metodă pas cu pas și carduri descărcabile",
       hy: "Քայլ առ քայլ մեթոդ և ներբեռնվող քարտեր"
     },
-    toolLink: 'https://www.designkit.org/methods/build-run-prototypes.html'
+    toolLink: {
+      en: 'https://www.designkit.org/methods/build-run-prototypes.html',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-099',
@@ -6080,7 +6508,12 @@ const toolCatalogue = [
       ro: "Platformă digitală",
       hy: "Թվային հարթակ"
     },
-    toolLink: 'https://bawear-score.com'
+    toolLink: {
+      en: 'https://bawear-score.com',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
   },
   {
     id: 'resource-100',
@@ -6153,8 +6586,86 @@ const toolCatalogue = [
       ro: "Șablon Excel",
       hy: "Excel ձևանմուշ"
     },
-    toolLink:
-      'https://www.thinkstep-anz.com/services/circular-economy/material-circularity-indicator-mci-calculator/'
+    toolLink: {
+      en: 'https://www.thinkstep-anz.com/services/circular-economy/material-circularity-indicator-mci-calculator/',
+      uk: '',
+      ro: '',
+      hy: ''
+    }
+  },
+  {
+    id: 'resource-101',
+    slug: 'circular-economy-for-businesses-course',
+    title: {
+      en: 'Circular Economy for Businesses',
+      uk: 'Циркулярна економіка для підприємств',
+      ro: 'Economia circulară pentru întreprinderi',
+      hy: 'Շրջանաձև տնտեսություն ձեռնարկությունների համար'
+    },
+    description:
+      {
+        en: "The course covers the fundamentals of the circular economy (including strategies and business models), the benefits for businesses, and approaches to implementing and measuring circularity.",
+        uk: "Курс охоплює основи циркулярної економіки (включно зі стратегіями та бізнес-моделями), переваги для підприємств, а також підходи до впровадження та оцінки циркулярності.",
+        ro: "Cursul prezintă bazele economiei circulare (inclusiv strategiile și modelele de afaceri), beneficiile pentru întreprinderi și abordările privind implementarea și măsurarea circularității.",
+        hy: "Դասընթացն ընդգրկում է շրջանաձև տնտեսության հիմունքները (ներառյալ ռազմավարություններն ու բիզնես մոդելները), ձեռնարկությունների համար դրա առավելությունները, ինչպես նաև շրջանաձևության ներդրման և չափման մոտեցումները։"
+      },
+    about:
+      {
+        en: "A structured, modular, self-paced e-learning course that explains how companies can transition to a circular economy. Tailored to the Ukrainian context, the course features practical examples from both Ukrainian and international companies.|| Through a combination of theory, case studies, and interactive exercises, participants will gain a clear understanding of circular economy principles, strategies, and business models.",
+        uk: "Структурований, модульний онлайн-курс пояснює, як компанії можуть перейти до циркулярної економіки. Курс адаптований до українських реалій і містить практичні приклади як з українських, так і з міжнародних компаній.|| Завдяки поєднанню теорії, конкретних прикладів і інтерактивних вправ учасники отримають чітке уявлення про принципи, стратегії та бізнес-моделі циркулярної економіки.",
+        ro: "Un curs de e-learning structurat, modular și auto-ritmat care explică modul în care companiile pot trece la o economie circulară. Adaptat contextului ucrainean, cursul prezintă exemple practice atât din companii ucrainene, cât și internaționale.|| Printr-o combinație de teorie, studii de caz și exerciții interactive, participanții vor dobândi o înțelegere clară a principiilor, strategiilor și modelelor de afaceri ale economiei circulare.",
+        hy: "Կառուցված, մոդուլային, ինքնուրույն էլեկտրոնային ուսուցման դասընթաց, որը բացատրում է, թե ինչպես կարող են ընկերությունները անցնել շրջանաձև տնտեսության: Դասընթացը հարմարեցված է Ուկրաինայի համատեքստին և պարունակում է գործնական օրինակներ ինչպես ուկրաինական, այնպես էլ միջազգային ընկերություններից:|| Թեորիայի, դեպքերի ուսումնասիրությունների և ինտերակտիվ վարժությունների համադրությամբ մասնակիցները կստանան շրջանաձև տնտեսության սկզբունքների, ռազմավարությունների և բիզնես մոդելների հստակ պատկերացում:"
+    },
+    sector: 'Cross-sector',
+    effort: 'Low',
+    language: 'English, Ukrainian',
+    provider: {
+      en: 'UNIDO',
+      uk: 'ЮНІДО',
+      ro: '',
+      hy: ''
+    },
+    access: 'Sign up',
+    timeRequired:
+      {
+        en: "5-10 hours ",
+        uk: "5-10 годин",
+        ro: "5-10 ore",
+        hy: "5-10 ժամ"
+      },
+    preparationNeeded:
+      {
+        en: "No preparation is needed.",
+        uk: "Не потрібна підготовка.",
+        ro: "Nu este necesară nicio pregătire.",
+        hy: "Պատրաստություն չի պահանջվում։"
+      },
+    output:
+      {
+        en: "|| - Build a strong foundation in circular economy concepts and their relevance for businesses || - Learn how key circular economy strategies and business models can be applied in practice || - Develop the knowledge needed to implement and assess circular economy initiatives within a company",
+        uk: "|| - Сформуєте міцну базу знань щодо концепцій циркулярної економіки та їхнього значення для бізнесу || - Дізнаєтеся, як ключові стратегії та бізнес-моделі циркулярної економіки можна застосовувати на практиці || - Отримаєте знання, необхідні для впровадження та оцінювання ініціатив із циркулярної економіки для компанії",
+        ro: "|| - Construiește o bază solidă în conceptele economiei circulare și relevanța lor pentru afaceri || - Află cum pot fi aplicate în practică strategiile și modelele de afaceri cheie ale economiei circulare || - Dezvoltă cunoștințele necesare pentru implementarea și evaluarea inițiativelor de economie circulară în cadrul unei companii",
+        hy: "|| - Շարունակեք ամուր հիմք շրջանաձև տնտեսության հասկացությունների և դրանց կարևորության վերաբերյալ ձեռնարկությունների համար || - Գտեք, թե ինչպես կարող են կիրառվել շրջանաձև տնտեսության հիմնական ռազմավարությունները և բիզնես մոդելները պրակտիկայում || - Զարգացրեք անհրաժեշտ գիտելիքները ընկերությունում շրջանաձև տնտեսության նախաձեռնությունները իրականացնելու և գնահատելու համար"
+      },
+    bestFor:
+      {
+        en: "The course is intended for business owners, managers, and professionals from various economic sectors, as well as consultants and business associations that support businesses in adopting circular practices.",
+        uk: "Курс призначений для власників бізнесу, менеджерів та фахівців із різних економічних секторів, а також консультантів і бізнес-асоціацій, які підтримують підприємства у впровадженні циркулярних практик.",
+        ro: "Cursul se adresează proprietarilor de afaceri, managerilor și profesioniștilor din diverse sectoare economice, precum și consultanților și asociațiilor de afaceri care sprijină întreprinderile în adoptarea practicilor circulare.",
+        hy: "Դասընթացը նախատեսված է ձեռնարկությունների սեփականատերերի, ղեկավարների և տարբեր տնտեսական ոլորտների մասնագետների, ինչպես նաև խորհրդատուների և ձեռնարկությունների աջակցող բիզնես ասոցիացիաների համար, որոնք աջակցում են ձեռնարկություններին շրջանաձև պրակտիկաներ ընդունելու գործում։"
+      },
+    format: {
+      en: "e-course",
+      uk: "Онлайн-курс",
+      ro: "Curs online",
+      hy: "Էլեկտրոնային դասընթաց"
+    },
+    toolLink: {
+      en: 'https://www.recpc.org/circular-economy-4-companies-online-course-en/',
+      uk: 'https://www.recpc.org/circular-economy-4-companies-online-course/',
+      ro: '',
+      hy: ''
+    }
   },
 ];
 
