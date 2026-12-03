@@ -6604,22 +6604,22 @@ const toolCatalogue = [
     },
     description:
       {
-        en: "The course covers the fundamentals of the circular economy (including strategies and business models), the benefits for businesses, and approaches to implementing and measuring circularity.",
-        uk: "Курс охоплює основи циркулярної економіки (включно зі стратегіями та бізнес-моделями), переваги для підприємств, а також підходи до впровадження та оцінки циркулярності.",
-        ro: "Cursul prezintă bazele economiei circulare (inclusiv strategiile și modelele de afaceri), beneficiile pentru întreprinderi și abordările privind implementarea și măsurarea circularității.",
-        hy: "Դասընթացն ընդգրկում է շրջանաձև տնտեսության հիմունքները (ներառյալ ռազմավարություններն ու բիզնես մոդելները), ձեռնարկությունների համար դրա առավելությունները, ինչպես նաև շրջանաձևության ներդրման և չափման մոտեցումները։"
+        en: "A self-paced e-learning course on the circular economy for SMEs.",
+        uk: "Електронний навчальний курс із циркулярної економіки для малих та середніх підприємств",
+        ro: "Un curs de e-learning auto-ritmat despre economia circulară pentru IMM-uri.",
+        hy: "Ինքնուրույն էլեկտրոնային ուսուցման դասընթաց շրջանաձև տնտեսության վերաբերյալ ՓՄՁ-ների համար։"
       },
     about:
       {
-        en: "A structured, modular, self-paced e-learning course that explains how companies can transition to a circular economy. Tailored to the Ukrainian context, the course features practical examples from both Ukrainian and international companies.|| Through a combination of theory, case studies, and interactive exercises, participants will gain a clear understanding of circular economy principles, strategies, and business models.",
-        uk: "Структурований, модульний онлайн-курс пояснює, як компанії можуть перейти до циркулярної економіки. Курс адаптований до українських реалій і містить практичні приклади як з українських, так і з міжнародних компаній.|| Завдяки поєднанню теорії, конкретних прикладів і інтерактивних вправ учасники отримають чітке уявлення про принципи, стратегії та бізнес-моделі циркулярної економіки.",
-        ro: "Un curs de e-learning structurat, modular și auto-ritmat care explică modul în care companiile pot trece la o economie circulară. Adaptat contextului ucrainean, cursul prezintă exemple practice atât din companii ucrainene, cât și internaționale.|| Printr-o combinație de teorie, studii de caz și exerciții interactive, participanții vor dobândi o înțelegere clară a principiilor, strategiilor și modelelor de afaceri ale economiei circulare.",
-        hy: "Կառուցված, մոդուլային, ինքնուրույն էլեկտրոնային ուսուցման դասընթաց, որը բացատրում է, թե ինչպես կարող են ընկերությունները անցնել շրջանաձև տնտեսության: Դասընթացը հարմարեցված է Ուկրաինայի համատեքստին և պարունակում է գործնական օրինակներ ինչպես ուկրաինական, այնպես էլ միջազգային ընկերություններից:|| Թեորիայի, դեպքերի ուսումնասիրությունների և ինտերակտիվ վարժությունների համադրությամբ մասնակիցները կստանան շրջանաձև տնտեսության սկզբունքների, ռազմավարությունների և բիզնես մոդելների հստակ պատկերացում:"
+        en: "The course explains how companies can transition to a circular economy, covering the fundamentals of the circular economy (including strategies and business models), the benefits for businesses, and approaches to implementing and measuring circularity. The course also features practical examples from both Ukrainian and international companies.",
+        uk: "Курсу пояснює, як підприємства можуть перейти до циркулярної економіки, розглядаючи основи циркулярної економіки (включно зі стратегіями та бізнес-моделями), переваги для бізнесу, а також підходи до впровадження та оцінки циркулярності. Курс також містить практичні приклади як українських, так і міжнародних компаній.",
+        ro: "Cursul explică modul în care companiile pot trece la o economie circulară, acoperind fundamentele economiei circulare (inclusiv strategiile și modelele de afaceri), beneficiile pentru afaceri și abordările de implementare și măsurare a circularității. Cursul include, de asemenea, exemple practice din companii ucrainene și internaționale.",
+        hy: "Դասընթացը բացատրում է, թե ինչպես կարող են ընկերությունները անցնել շրջանաձև տնտեսության, ընդգրկելով շրջանաձև տնտեսության հիմունքները (ներառյալ ռազմավարությունները և բիզնես մոդելները), ձեռնարկությունների համար առավելությունները և շրջանաձևությունը իրականացնելու և չափելու մոտեցումները: Դասընթացը նաև ներառում է գործնական օրինակներ ինչպես ուկրաինական, այնպես էլ միջազգային ընկերություններից։"
     },
     journeyPhases: ['Learn'],
     sector: 'Cross-sector',
-    effort: 'Low',
-    language: 'English, Ukrainian',
+    effort: 'Medium',
+    language: 'Ukrainian',
     provider: {
       en: 'UNIDO',
       uk: 'ЮНІДО',
@@ -6629,34 +6629,34 @@ const toolCatalogue = [
     access: 'Sign up',
     timeRequired:
       {
-        en: "5-10 hours ",
-        uk: "5-10 годин",
-        ro: "5-10 ore",
-        hy: "5-10 ժամ"
+        en: "5 hours to complete",
+        uk: "5 годин на проходження",
+        ro: "5 ore pentru finalizare",
+        hy: "5 ժամ ավարտելու համար"
       },
     preparationNeeded:
       {
-        en: "No preparation is needed.",
-        uk: "Не потрібна підготовка.",
-        ro: "Nu este necesară nicio pregătire.",
-        hy: "Պատրաստություն չի պահանջվում։"
+        en: "None",
+        uk: "Не потрібна",
+        ro: "Nu este necesar",
+        hy: "Պահանջված չէ"
       },
     output:
       {
-        en: "|| - Build a strong foundation in circular economy concepts and their relevance for businesses || - Learn how key circular economy strategies and business models can be applied in practice || - Develop the knowledge needed to implement and assess circular economy initiatives within a company",
-        uk: "|| - Сформуєте міцну базу знань щодо концепцій циркулярної економіки та їхнього значення для бізнесу || - Дізнаєтеся, як ключові стратегії та бізнес-моделі циркулярної економіки можна застосовувати на практиці || - Отримаєте знання, необхідні для впровадження та оцінювання ініціатив із циркулярної економіки для компанії",
-        ro: "|| - Construiește o bază solidă în conceptele economiei circulare și relevanța lor pentru afaceri || - Află cum pot fi aplicate în practică strategiile și modelele de afaceri cheie ale economiei circulare || - Dezvoltă cunoștințele necesare pentru implementarea și evaluarea inițiativelor de economie circulară în cadrul unei companii",
-        hy: "|| - Շարունակեք ամուր հիմք շրջանաձև տնտեսության հասկացությունների և դրանց կարևորության վերաբերյալ ձեռնարկությունների համար || - Գտեք, թե ինչպես կարող են կիրառվել շրջանաձև տնտեսության հիմնական ռազմավարությունները և բիզնես մոդելները պրակտիկայում || - Զարգացրեք անհրաժեշտ գիտելիքները ընկերությունում շրջանաձև տնտեսության նախաձեռնությունները իրականացնելու և գնահատելու համար"
+        en: "Clear understanding of the transition to the circular economy. Certificate of completion.",
+        uk: "Чітке розуміння процесу переходу до циркулярної економіки. Сертифікат про проходження курсу.",
+        ro: "O înțelegere clară a tranziției către economia circulară. Certificat de finalizare.",
+        hy: "Շրջանաձև տնտեսության անցման հստակ ըմբռնում: Ավարտման վկայական։"
       },
     bestFor:
       {
-        en: "The course is intended for business owners, managers, and professionals from various economic sectors, as well as consultants and business associations that support businesses in adopting circular practices.",
-        uk: "Курс призначений для власників бізнесу, менеджерів та фахівців із різних економічних секторів, а також консультантів і бізнес-асоціацій, які підтримують підприємства у впровадженні циркулярних практик.",
-        ro: "Cursul se adresează proprietarilor de afaceri, managerilor și profesioniștilor din diverse sectoare economice, precum și consultanților și asociațiilor de afaceri care sprijină întreprinderile în adoptarea practicilor circulare.",
-        hy: "Դասընթացը նախատեսված է ձեռնարկությունների սեփականատերերի, ղեկավարների և տարբեր տնտեսական ոլորտների մասնագետների, ինչպես նաև խորհրդատուների և ձեռնարկությունների աջակցող բիզնես ասոցիացիաների համար, որոնք աջակցում են ձեռնարկություններին շրջանաձև պրակտիկաներ ընդունելու գործում։"
+        en: "SMEs and business associations",
+        uk: "МСП і бізнес-асоціації",
+        ro: "IMM-uri și asociații de afaceri",
+        hy: "ՓՄՁ-ներ և բիզնես ասոցիացիաներ"
       },
     format: {
-      en: "e-course",
+      en: "Online course",
       uk: "Онлайн-курс",
       ro: "Curs online",
       hy: "Էլեկտրոնային դասընթաց"
