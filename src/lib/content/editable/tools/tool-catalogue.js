@@ -18,6 +18,17 @@
 	  Normalization, filter lists and display cleanup are handled in
 	  src/lib/content/technical/tool-catalogue-utils.js. Editors should not edit that file.
 
+	  CATALOGUE ORDER AND TOOL LANGUAGES:
+	  The `language` field lists the languages the external tool actually offers.
+	  Use English language names separated by commas, e.g. 'English, Ukrainian'.
+	  After applying the visitor's filters, the catalogue shows tools available in
+	  the selected website language first: English, Ukrainian, Romanian or Armenian.
+	  Multilingual tools qualify whenever they include that language. Other tools
+	  follow, with the order in this file preserved within both groups.
+	  This ordering does not hide tools or change the visitor's filter selections.
+	  Translated text and `toolLink` URLs are edited separately; list a language here
+	  only when the external tool is available in it.
+
 	  TOOL LINKS BY LANGUAGE:
 	  Each `toolLink` has `en`, `uk`, `ro` and `hy` URL slots.
 	  Keep the shared/default URL in `en`. Add a language-specific URL in the
@@ -85,7 +96,7 @@ const toolCatalogue = [
     sector: 'Cross-sector',
     /* effort should be either 'Low', 'Medium' or 'High'. This is a quick assessment based on the time required and preparation needed. */
     effort: 'Medium',
-    /* language should have a comma in between to separate multiple languages */
+    /* Actual tool languages, separated by commas. Used for filtering and language-first ordering. */
     language: 'English',
     /* provider is the name of the organisation or company that provides the tool. */
     provider: {

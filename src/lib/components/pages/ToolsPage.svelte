@@ -22,6 +22,15 @@
   $: normalisedSearch = searchTerm.trim().toLowerCase();
 
   const NO_PHASE = 'None';
+  /** @type {Record<string, string>} */
+  const TOOL_LANGUAGE_BY_PAGE_LANGUAGE = {
+    en: 'English',
+    uk: 'Ukrainian',
+    ro: 'Romanian',
+    hy: 'Armenian'
+  };
+
+  $: preferredToolLanguage = TOOL_LANGUAGE_BY_PAGE_LANGUAGE[currentLanguage];
 
   /**
    * @param {any} resource
@@ -133,6 +142,12 @@
     })
   );
 
+  // Order the filtered results only, preserving catalogue order within both groups.
+  $: orderedResources = [
+    ...filteredResources.filter((resource) => resource.filterValues.languages.includes(preferredToolLanguage)),
+    ...filteredResources.filter((resource) => !resource.filterValues.languages.includes(preferredToolLanguage))
+  ];
+
   function resetFilters() {
     selectedPhase = '';
     selectedSector = '';
@@ -217,7 +232,7 @@
 
     {#if filteredResources.length > 0}
       <div class="resource-grid">
-        {#each filteredResources as resource (resource.id)}
+        {#each orderedResources as resource (resource.id)}
           <ResourceCard {resource} />
         {/each}
       </div>
