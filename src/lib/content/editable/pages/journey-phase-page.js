@@ -5,7 +5,7 @@
 */
 export const journeyPhasePage = {
   backLink: { en: 'Back to journey phases', uk: 'Назад до етапів шляху', ro: 'Înapoi la etape', hy: 'Վերադառնալ զարգացման գործընթացի  փուլերին' },
-  summaryBackLink: { en: 'Back to all journey phases', uk: 'Назад до всіх етапів шляху', ro: 'Înapoi la toate etapele', hy: 'Վերադառնալ բոլոր փուլերին' },
+  summaryBackLink: { en: 'Back to all journey phases', uk: 'Назад до всіх етапів шляху', ro: 'Înapoi la pagina cu toate etapele', hy: 'Վերադառնալ բոլոր փուլերին' },
   keyOutputs: { en: 'Key outputs:', uk: 'Основні результати:', ro: 'Rezultate principale:', hy: 'Հիմնական արդյունքներ․' },
   start: { en: 'Start', uk: 'Розпочати', ro: 'Începe', hy: 'Սկսել' },
   step: { en: 'Step', uk: 'Крок', ro: 'Pasul', hy: 'Քայլ' },

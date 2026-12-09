@@ -33,7 +33,7 @@ export const constructionCasesSection = {
   intro: {
     en: 'The following examples show how circular economy strategies and practices have been applied in real businesses. To explore more cases, visit the “Case Collection” page and filter by the construction sector to find all relevant cases.',
     uk: 'Наведені нижче приклади демонструють, як циркулярні стратегії та підходи застосовуються в реальному бізнесі. Щоб ознайомитися з іншими практичними прикладами, перейдіть до розділу «Добірка прикладів» та відфільтруйте матеріали за будівельною галуззю.',
-    ro: 'Exemplele de mai jos arată cum au fost aplicate strategiile și practicile economiei circulare în afaceri reale. Pentru mai multe studii de caz, vizitează pagina „Colecția de cazuri” și filtrează după sectorul construcțiilor.',
+    ro: 'Exemplele de mai jos arată cum au fost aplicate strategiile și practicile economiei circulare în afaceri reale. Pentru mai multe studii de caz, vizitează pagina „Colecția de cazuri” și filtrează în funcție de sectorul construcțiilor.',
     hy: 'Ստորեւ բերված օրինակները ցույց են տալիս, թե ինչպես են շրջանաձեւ տնտեսության ռազմավարություններն ու գործելակերպերը կիրառվել իրական բիզնեսներում։ Այլ օրինակներ դիտելու համար այցելեք «Օրինակների հավաքածու» էջ եւ զտեք ըստ շինարարության ոլորտի։'
   },
   featuredCaseNames: [

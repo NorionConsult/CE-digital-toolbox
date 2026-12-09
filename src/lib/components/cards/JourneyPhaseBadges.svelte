@@ -14,7 +14,7 @@
     journeyPhases: {
       en: 'Journey phases',
       uk: 'Фази шляху',
-      ro: 'Fazele parcursului',
+      ro: 'Etapele parcursului',
       hy: 'Ճանապարհի փուլերը'
     }
   };
