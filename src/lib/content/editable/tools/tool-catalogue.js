@@ -999,11 +999,12 @@ const toolCatalogue = [
           + " || **Expected outcomes:** By the end of the exercise, your team will have a prioritised view of the most relevant circular strategies, a shared understanding of key opportunities and obstacles, and a clear focus area for developing your circular business model."
           + " || **Preparation (5 min)**"
           + " || Print the Circular Strategies Wheel at A1 size and position it so the whole team can read and work on it at the same time, ideally on a wall at standing height. Make sure every participant has pens and a set of all three Post-it colours before you begin."
-          + " || Best for: Teams of 3-8 people"
+          + " || Best for: Teams of 2-5 people"
           + " || **You will need:**"
           + " || - Circular Strategies Wheel canvas, printed at A1 and placed where everyone can reach it"
           + " || - Post-its in three colours: green for opportunities, yellow for curiosities and pink for challenges"
           + " || - Pens for everyone"
+          + " || [Circular Strategies Wheel Canvas](https://ddc.dk/wp-content/uploads/2020/10/Circular_strategies_wheel_canvas.pdf)"
           + " || **Step 1 (10-15 min): Individual brainstorm**"
           + " || Working individually and in silence, each person reviews the circular strategies on the wheel and responds with Post-its: green for clear potential, yellow for areas of curiosity and pink for challenges or obstacles."
           + " || **Tip:** Start with a 5-minute timer to encourage instinctive responses. When time is up, each person shares and places their Post-its on the wheel. Then run a second 5-minute round; hearing others’ perspectives often sparks new ideas."
@@ -1014,11 +1015,12 @@ const toolCatalogue = [
           + " || **Очікувані результати:** наприкінці вправи команда отримає пріоритетний перелік найактуальніших циркулярних стратегій, спільне розуміння ключових можливостей і перешкод, а також чіткий фокус для розвитку циркулярної бізнес-моделі."
           + " || **Підготовка (5 хв)**"
           + " || Роздрукуйте шаблон «Колесо циркулярних стратегій» у форматі A1 та закріпіть його так, щоб уся команда могла вільно читати схему та працювати разом – найкраще на стіні на рівні очей. Переконайтеся, що перед початком роботи кожен учасник має ручку та набір стікерів усіх трьох кольорів."
-          + " || Оптимальний склад: команди від 3 до 8 осіб"
+          + " || Оптимальний склад: команди від 2 до 5 осіб"
           + " || **Вам знадобляться:**"
           + " || - Шаблон «Колесо циркулярних стратегій», роздрукований у форматі A1 та розміщений у зручному для спільної роботи місці"
           + " || - Стікери трьох кольорів: зелені – для можливостей, жовті – для відкритих питань і цікавих ідей, рожеві – для викликів та обмежень"
           + " || - Ручки або маркери для кожного учасника"
+          + " || [Шаблон «Колесо циркулярних стратегій»](https://ddc.dk/wp-content/uploads/2020/10/Circular_strategies_wheel_canvas.pdf)"
           + " || **Крок 1 (10-15 хв): Індивідуальний мозковий штурм**"
           + " || Працюючи індивідуально та без взаємодії з іншими, кожен учасник ознайомлюється зі стратегіями циркулярної економіки на колесі та фіксує свої думки на стікерах відповідного кольору: зелені – для явного потенціалу й можливостей, жовті – для відкритих запитань чи цікавих ідей, рожеві – для викликів або перешкод."
           + " || **Порада:** встановіть таймер на 5 хвилин для першого раунду, щоб стимулювати швидкі та інтуїтивні відповіді. Коли час вичерпається, кожен учасник озвучує та наклеює свої стікери на колесо. Після цього запустіть другий 5-хвилинний раунд: думки колег часто підштовхують до нових несподіваних ідей."
@@ -1029,11 +1031,12 @@ const toolCatalogue = [
           + " || **Rezultate așteptate:** La finalul exercițiului, echipa ta va avea o imagine prioritizată a celor mai relevante strategii circulare, o înțelegere comună a oportunităților și obstacolelor-cheie și o zonă clară de focus pentru dezvoltarea modelului de afaceri circular."
           + " || **Pregătire (5 min)**"
           + " || Tipărește Circular Strategies Wheel la dimensiunea A1 și amplasează-l astfel încât întreaga echipă să îl poată citi și folosi în același timp, ideal pe un perete la înălțimea de lucru. Înainte de început, asigură-te că fiecare participant are pixuri și seturi de Post-it în toate cele trei culori."
-          + " || Potrivit pentru: echipe de 3-8 persoane"
+          + " || Potrivit pentru: echipe de 2-5 persoane"
           + " || **Vei avea nevoie de:**"
           + " || - Canvasul Circular Strategies Wheel, tipărit la A1 și amplasat unde toți îl pot accesa"
           + " || - Post-it-uri în trei culori: verde pentru oportunități, galben pentru curiozități și roz pentru provocări"
           + " || - Pixuri pentru toți"
+          + " || [Șablonul „Roata strategiilor circulare”](https://ddc.dk/wp-content/uploads/2020/10/Circular_strategies_wheel_canvas.pdf)"
           + " || **Pasul 1 (10-15 min): Brainstorming individual**"
           + " || Lucrând individual, fiecare persoană analizează strategiile circulare de pe roată și răspunde cu Post-it-uri: verde pentru potențial clar, galben pentru zone de curiozitate și roz pentru provocări sau obstacole."
           + " || **Sfat:** Începe cu un cronometru de 5 minute pentru a încuraja răspunsurile instinctive. Când timpul expiră, fiecare persoană își prezintă ideile și pune Post-it-urile pe roată. Apoi organizează o a doua rundă de 5 minute; perspectivele celorlalți declanșează adesea idei noi."
@@ -1044,11 +1047,12 @@ const toolCatalogue = [
           + " || **Ակնկալվող արդյունքներ․** Վարժության ավարտին ձեր թիմը կունենա առավել համապատասխան շրջանաձեւ ռազմավարությունների առաջնահերթացված պատկեր, հիմնական հնարավորությունների ու խոչընդոտների ընդհանուր ըմբռնում եւ հստակ ուղղություն շրջանաձեւ բիզնես մոդելը զարգացնելու համար։"
           + " || **Նախապատրաստում (5 րոպե)**"
           + " || Տպեք Circular Strategies Wheel-ը A1 չափով եւ տեղադրեք այնպես, որ ամբողջ թիմը կարողանա միաժամանակ կարդալ եւ աշխատել դրա վրա, ցանկալի է՝ պատին կանգնած բարձրության վրա։ Սկսելուց առաջ համոզվեք, որ յուրաքանչյուր մասնակից ունի գրիչներ եւ երեք գույնի Post-it նշումներ։"
-          + " || Լավագույնը՝ 3-8 հոգանոց թիմերի համար"
+          + " || Լավագույնը՝ 2-5 հոգանոց թիմերի համար"
           + " || **Ձեզ պետք կլինի՝**"
           + " || - Շրջանաձև ռազմավարությունների անիվի աշխատանքային ձևանմուշ՝ տպագրված A1 չափսով և տեղադրված բոլորի համար հասանելի վայրում։"
           + " || - Post-it նշումներ երեք գույնով՝ կանաչը հնարավորությունների, դեղինը հետաքրքրությունների, վարդագույնը մարտահրավերների համար"
           + " || - Գրիչներ բոլորի համար"
+          + " || [«Շրջանաձեւ ռազմավարությունների անիվ» ձևանմուշ](https://ddc.dk/wp-content/uploads/2020/10/Circular_strategies_wheel_canvas.pdf)"
           + " || **Քայլ 1 (10-15 րոպե): Անհատական գաղափարների գեներացում**"
           + " || Անհատապես եւ լուռ աշխատելով՝ յուրաքանչյուր մասնակից ուսումնասիրում է անիվի շրջանաձեւ ռազմավարությունները եւ արձագանքում Post-it նշումներով՝ կանաչը հստակ ներուժի, դեղինը հետաքրքրության ոլորտների, վարդագույնը մարտահրավերների կամ խոչընդոտների համար։"
           + " || **Խորհուրդ․** Սկսեք 5 րոպեանոց ժամանակաչափով՝ բնազդային արձագանքները խրախուսելու համար։ Երբ ժամանակը ավարտվում է, յուրաքանչյուր մասնակից կիսվում է եւ տեղադրում իր Post-it նշումները անիվի վրա։ Այնուհետեւ անցկացրեք երկրորդ 5 րոպեանոց փուլը․ մյուսների տեսանկյունները հաճախ նոր գաղափարներ են առաջացնում։"
@@ -1092,13 +1096,13 @@ const toolCatalogue = [
       hy: "Բոլոր ՓՄՁ-ները"
     },
     format: {
-      en: "Miro board or print out",
-      uk: "Дошка Miro або роздрукований варіант",
-      ro: "Miro tablă sau imprimă",
-      hy: "Miro տախտակ կամ տպեք"
+      en: "Workshop template",
+      uk: "Шаблон для семінару",
+      ro: "Șablon pentru atelier",
+      hy: "Աշխատարանի ձևանմուշ"
     },
     toolLink: {
-      en: 'https://ddc.dk/wp-content/uploads/2020/10/Circular_strategies_wheel_canvas.pdf',
+      en: 'https://ddc.dk/vaerktoejer/tool-01-circular-strategies-wheel/',
       uk: '',
       ro: '',
       hy: ''

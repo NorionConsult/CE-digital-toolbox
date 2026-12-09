@@ -189,7 +189,7 @@ const identifyOptionsSection = {
       },
       details: [
         { en: 'Time: 30-35 minutes', uk: 'Тривалість: 30-35 хвилин', ro: 'Timp: 30-35 de minute', hy: 'Ժամանակ՝ 30-35 րոպե' },
-        { en: 'Best for: Teams of 3-8 people', uk: 'Оптимальний склад: команди від 3 до 8 осіб', ro: 'Potrivit pentru: echipe de 3-8 persoane', hy: 'Լավագույնը՝ 3-8 հոգանոց թիմերի համար' }
+        { en: 'Best for: Teams of 2-5 people', uk: 'Оптимальний склад: команди від 2 до 5 осіб', ro: 'Potrivit pentru: echipe de 2-5 persoane', hy: 'Լավագույնը՝ 2-5 հոգանոց թիմերի համար' }
       ],
       listTitle: { en: 'You will need:', uk: 'Вам знадобляться:', ro: 'Vei avea nevoie de:', hy: 'Ձեզ պետք կլինի՝' },
       items: [
