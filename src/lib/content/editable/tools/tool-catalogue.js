@@ -1470,7 +1470,7 @@ const toolCatalogue = [
       hy: "Թվային գործիք"
     },
     toolLink: {
-      en: 'https://www.stan2web.net/download%20files/software/STAN-2-7-101-EN.zip',
+      en: 'https://www.stan2web.net/',
       uk: '',
       ro: '',
       hy: ''
