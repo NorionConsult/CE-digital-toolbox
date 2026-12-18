@@ -164,6 +164,12 @@ const taxonomyLabels = {
       ro: 'Armenia',
       hy: 'Հայաստան'
     },
+    Denmark: {
+      en: 'Denmark',
+      uk: 'Данія',
+      ro: 'Danemarca',
+      hy: 'Դանիա'
+    },
     'Republic of Moldova': {
       en: 'Republic of Moldova',
       uk: 'Республіка Молдова',
