@@ -2038,7 +2038,7 @@ const toolCatalogue = [
       hy: "Թվային գործիք"
     },
     toolLink: {
-      en: 'https://ecodesign.bpf.co.uk/search',
+      en: 'https://www.bpf.co.uk/design/ecodesign-home.aspx',
       uk: '',
       ro: '',
       hy: ''
@@ -2109,7 +2109,7 @@ const toolCatalogue = [
       hy: "Թվային գործիք"
     },
     toolLink: {
-      en: 'https://the-recycling-partnership.us.auth0.com/login?state=hKFo2SBORzZKZGtWTkJxSTZBVlp0LUcwT2lGM2JXbExKRlpZeaFupWxvZ2luo3RpZNkgc0pMVGlWOFdJY3hTZXNjV1lsTk5sMUFJTmduM3NZaGWjY2lk2SBlVnQ0U2lzc0VTUHpGbXBoa0ptSzh0NTBScnRrc21ocA&client=eVt4SissESPzFmphkJmK8t50Rrtksmhp&protocol=oauth2&scope=openid%20profile%20email&response_type=id_token&redirect_uri=https%3A%2F%2Fapi.packaging.recyclingpartnership.org%2Fauth%2Fcallback&response_mode=form_post&nonce=xWgTW6dMeXdwqfpT4dbri4fe-c0e51XbvGYpeyvE5L8',
+      en: 'https://recyclingpartnership.org/circular-packaging-assessment/',
       uk: '',
       ro: '',
       hy: ''
@@ -2255,7 +2255,7 @@ const toolCatalogue = [
       hy: "Թվային գործիք"
     },
     toolLink: {
-      en: 'https://www.greenkey.global/green-key-toolbox-1',
+      en: 'https://www.greenkey.global/toolbox',
       uk: '',
       ro: '',
       hy: ''
@@ -2443,7 +2443,7 @@ const toolCatalogue = [
     effort: 'Medium',
     language: 'English',
     provider: {
-      en: 'Interreg',
+      en: 'University of Peloponnese',
       uk: '',
       ro: '',
       hy: ''
@@ -2480,7 +2480,7 @@ const toolCatalogue = [
       hy: "Թվային գործիք"
     },
     toolLink: {
-      en: 'https://www.incircle-kp.eu/self-assessment/',
+      en: 'https://self-assessment.regenerativetourism.eu/',
       uk: '',
       ro: '',
       hy: ''
@@ -5207,148 +5207,6 @@ const toolCatalogue = [
     }
   },
   {
-    id: 'resource-082',
-    slug: 'recyclass-steel',
-    title: {
-      en: 'Recyclass Steel',
-      uk: '',
-      ro: '',
-      hy: ''
-    },
-    description:
-      {
-        en: "A free self-assessment platform for evaluating how well steel packaging is designed for recycling.",
-        uk: "Безкоштовна платформа самооцінювання для визначення придатності сталевого паковання до перероблення відповідно до його дизайну.",
-        ro: "O platformă gratuită de autoevaluare pentru a evalua cât de bine sunt proiectate ambalajele din oțel pentru reciclare.",
-        hy: "Անվճար ինքնագնահատման հարթակ՝ գնահատելու համար, թե որքան լավ է պողպատե փաթեթավորումը նախատեսված վերամշակման համար։"
-      },
-    about:
-      {
-        en: "The RecyClass Steel Tool is a free online self-assessment platform, published by RecyClass with CIRCPACK (Veolia), that lets brands evaluate steel packaging recyclability against the RecyClass Recyclability Methodology, aligned with EN 13430. Users work through five steps: describing the packaging, confirming eligibility under the methodology's scope, selecting packaging type, and completing a Design for Recycling assessment covering mass balance (recoverable material), design incompatibilities affecting recyclate quality, and an \"easy to empty\" index. || The tool then assigns a class: A (no recyclability issues, closed-loop potential), B (minor issues, mostly closed-loop), C (issues affecting quality or causing material loss), or Not Recyclable (major design flaws or missing EU collection infrastructure). Results and a downloadable PDF report are generated once the analysis is complete, alongside a mapping of European waste management systems. It's meant as a design and screening aid, not certification; independent third-party verification is still required for formal recyclability claims.",
-        uk: "Інструмент RecyClass Steel – це безкоштовна онлайн-платформа для самооцінювання, опублікована RecyClass спільно з CIRCPACK (Veolia), яка дозволяє брендам оцінювати придатність сталевого паковання до перероблення відповідно до Методології придатності до перероблення RecyClass, узгодженої зі стандартом EN 13430. Користувачі проходять п’ять кроків: опис паковання, підтвердження відповідності сфері застосування методології, вибір типу паковання та проходження оцінки «Дизайн для перероблення», що охоплює матеріальний баланс (частку матеріалу, що підлягає відновленню), невідповідності дизайну, які впливають на якість вторинної сировини, та індекс «легкості видалення залишків». || Після цього інструмент присвоює клас: A (відсутність проблем із переробленням, потенціал для замкненого циклу), B (незначні проблеми, переважно замкнений цикл), C (проблеми, що впливають на якість або спричиняють втрату матеріалу) або «Не придатне до перероблення» (істотні недоліки дизайну або відсутність інфраструктури збирання в ЄС). Результати та PDF-звіт для завантаження формуються після завершення аналізу разом із картуванням європейських систем управління відходами. Інструмент призначений для допомоги в проєктуванні та первинній перевірці, а не для сертифікації; для офіційних тверджень щодо придатності до перероблення обов'язковою залишається незалежна сертифікація третьою стороною.",
-        ro: "RecyClass Steel Tool este o platformă online gratuită de autoevaluare, publicată de RecyClass împreună cu CIRCPACK (Veolia), care permite mărcilor să evalueze reciclabilitatea ambalajelor din oțel în raport cu Metodologia de reciclare RecyClass, aliniată cu EN 13430. Utilizatorii parcurg cinci pași: descrierea ambalajului, confirmarea eligibilității pentru ambalaj, selectarea tipului de ambalaj, selectarea eligibilității și a metodologiei Evaluarea reciclării care acoperă bilanțul de masă (material recuperabil), incompatibilități de proiectare care afectează calitatea reciclatului și un indice „ușor de golit”. || Instrumentul atribuie apoi o clasă: A (fără probleme de reciclare, potențial în buclă închisă), B (probleme minore, în mare parte în buclă închisă), C (probleme care afectează calitatea sau care cauzează pierderi de material) sau Nereciclabil (defecte majore de proiectare sau infrastructura UE de colectare lipsă). Rezultatele și un raport PDF descărcabil sunt generate odată ce analiza este finalizată, alături de o cartografiere a sistemelor europene de gestionare a deșeurilor. Este conceput ca un ajutor de proiectare și screening, nu de certificare; Verificarea independentă de la terți este încă necesară pentru declarațiile formale de reciclare.",
-        hy: "RecyClass Steel Tool-ը անվճար առցանց ինքնագնահատման հարթակ է, որը հրապարակվել է RecyClass-ի կողմից CIRCPACK-ով (Veolia), որը թույլ է տալիս բրենդներին գնահատել պողպատի փաթեթավորման վերամշակելիությունը RecyClass Recyclability Methodology-ի հետ՝ համապատասխանեցված EN 13430-ին: Օգտագործողները աշխատում են հինգ քայլով. Վերամշակման նախագծի գնահատման լրացում, որը ներառում է զանգվածի հավասարակշռությունը (վերականգնվող նյութ), նախագծման անհամատեղելիությունները, որոնք ազդում են վերամշակման որակի վրա և «հեշտ դատարկվող» ինդեքսը։ || Այնուհետև գործիքը վերագրում է դաս՝ A (վերամշակման հետ կապված խնդիրներ, փակ պոտենցիալ), B (փոքր խնդիրներ, հիմնականում՝ փակ հանգույց), C (խնդիրներ, որոնք ազդում են որակի վրա կամ առաջացնում են նյութական կորուստ) կամ Not Recyclable (դիզայնի հիմնական թերություններ կամ բացակայում է ԵՄ հավաքման ենթակառուցվածքը): Արդյունքները և ներբեռնվող PDF զեկույցը ստեղծվում են վերլուծության ավարտից հետո, ինչպես նաև եվրոպական թափոնների կառավարման համակարգերի քարտեզագրումը: Այն նախատեսված է որպես դիզայնի և զննման օգնություն, այլ ոչ թե հավաստագրում. Երրորդ կողմի անկախ ստուգումը դեռևս պահանջվում է վերամշակման պաշտոնական պահանջների համար։"
-      },
-    journeyPhases: ['Assess'],
-    sector: 'Cross-sector',
-    effort: 'Low',
-    language: 'English',
-    provider: {
-      en: 'Circpack',
-      uk: '',
-      ro: '',
-      hy: ''
-    },
-    access: 'Free',
-    timeRequired: {
-      en: "15 – 30 minutes",
-      uk: "15-30 хвилин",
-      ro: "15-30 de minute",
-      hy: "15-30 րոպե"
-    },
-    preparationNeeded: {
-      en: "Knowledge of your packaging materials including mass, dimensions and design features",
-      uk: "Знання характеристик матеріалів Вашого паковання, зокрема маси, розмірів та особливостей дизайну",
-      ro: "Cunoașterea materialelor dvs. de ambalare, inclusiv masa, dimensiunile și caracteristicile de proiectare",
-      hy: "Ձեր փաթեթավորման նյութերի իմացություն՝ ներառյալ զանգվածը, չափերը և դիզայնի առանձնահատկությունները"
-    },
-    output: {
-      en: "Recyclability class and a downloadable PDF report with improvement recommendations (sign up required to download report).",
-      uk: "Клас придатності до перероблення та PDF-звіт для завантаження з рекомендаціями щодо покращення (для завантаження звіту потрібна реєстрація)",
-      ro: "Clasa de reciclabilitate și un raport PDF descărcabil cu recomandări de îmbunătățire (este necesară înregistrarea pentru a descărca raportul).",
-      hy: "Վերամշակելիության դաս և ներբեռնվող PDF զեկույց՝ բարելավման առաջարկություններով (զեկույցը ներբեռնելու համար անհրաժեշտ է գրանցվել)։"
-    },
-    bestFor: {
-      en: "Manufacturers, brands and retailers using or designing steel packagings",
-      uk: "Виробники, бренди та роздрібні продавці, які використовують або проєктують сталеве паковання",
-      ro: "Producători, branduri și comercianți cu amănuntul care utilizează sau proiectează ambalaje din oțel",
-      hy: "Արտադրողներ, բրենդներ և մանրածախ վաճառողներ, որոնք օգտագործում կամ նախագծում են պողպատե փաթեթավորում"
-    },
-    format: {
-      en: "Online analysis tool",
-      uk: "Онлайн-інструмент для аналізу",
-      ro: "Instrument de analiză online",
-      hy: "Առցանց վերլուծության գործիք"
-    },
-    toolLink: {
-      en: 'https://tool.recyclass.eu/en/steel/tool/#step-1',
-      uk: '',
-      ro: '',
-      hy: ''
-    }
-  },
-  {
-    id: 'resource-083',
-    slug: 'recyclass-aluminium',
-    title: {
-      en: 'Recyclass Aluminium',
-      uk: '',
-      ro: '',
-      hy: ''
-    },
-    description:
-      {
-        en: "A free self-assessment platform for evaluating how well alumminium packaging is designed for recycling.",
-        uk: "Безкоштовна платформа самооцінювання для визначення придатності алюмінієвого паковання до перероблення відповідно до його дизайну.",
-        ro: "O platformă gratuită de autoevaluare pentru a evalua cât de bine sunt proiectate ambalajele din aluminiu pentru reciclare.",
-        hy: "Անվճար ինքնագնահատման հարթակ՝ գնահատելու համար, թե որքան լավ է ալյումինե փաթեթավորումը նախատեսված վերամշակման համար։"
-      },
-    about:
-      {
-        en: "The RecyClass Aluminium Tool is a free online self-assessment platform, published by RecyClass with CIRCPACK (Veolia), that lets brands evaluate aluminium packaging recyclability against the RecyClass recyclability methodology, aligned with EN 13430. Users work through five steps: describing the packaging, confirming eligibility (mainly aluminium by weight, accepted in household collection), selecting packaging type and characteristics (cans, bottles, foil, thickness, sortability), and entering total versus aluminium net weight to calculate a mass-balance ratio. || The tool then assigns a class: A (95%+ recyclable content), B (80 to 95%), C (70 to 80%), or Not Recyclable (below 70%). It's meant as a design and screening aid, not certification. RecyClass notes the output can support evidence for the EU's PPWR (Regulation 2025/40) but isn't sufficient proof of conformity on its own; independent third-party certification is still required.",
-        uk: "Інструмент RecyClass Aluminium – це безкоштовна онлайн-платформа для самооцінювання, опублікована RecyClass спільно з CIRCPACK (Veolia), яка дозволяє брендам оцінювати придатність алюмінієвого паковання до перероблення відповідно до методології придатності до перероблення RecyClass, узгодженої зі стандартом EN 13430. Користувачі проходять п’ять кроків: опис паковання, підтвердження відповідності критеріям (переважно алюміній за масою, приймається під час роздільного збирання побутових відходів), вибір типу та характеристик паковання (банки, пляшки, фольга, товщина, сортованість), а також введення загальної маси та чистої маси алюмінію для розрахунку матеріального балансу. || Після цього інструмент присвоює клас: A (понад 95% матеріалу, придатного до перероблення), B (від 80 до 95%), C (від 70 до 80%) або «Не придатне до перероблення» (менше 70%). Інструмент призначений для допомоги в проєктуванні та первинній перевірці, а не для сертифікації. RecyClass зазначає, що отримані результати можуть слугувати підтвердженням відповідності вимогам Регламенту ЄС щодо паковання та відходів паковання (PPWR, Регламент 2025/40), проте не є самодостатнім підтвердженням відповідності; для цього обов'язковою залишається незалежна сертифікація третьою стороною.",
-        ro: "Instrumentul RecyClass Aluminium este o platformă online gratuită de autoevaluare, publicată de RecyClass cu CIRCPACK (Veolia), care permite mărcilor să evalueze reciclabilitatea ambalajelor din aluminiu în raport cu metodologia de reciclare RecyClass, aliniată cu EN 13430. Utilizatorii parcurg cinci pași: descrierea ambalajului, confirmarea eligibilității ambalajului, confirmarea eligibilității în casă, acceptarea greutății aluminiului în gospodărie. tipul și caracteristicile (cutii, sticle, folie, grosime, sortabilitate) și introducerea greutății totale în raport cu greutatea netă a aluminiului pentru a calcula un raport masă-bilanț. || Instrumentul atribuie apoi o clasă: A (95% + conținut reciclabil), B (80 până la 95%), C (70 până la 80%) sau Nereciclabil (sub 70%). Este conceput ca un ajutor de proiectare și screening, nu de certificare. RecyClass observă că rezultatul poate susține dovezi pentru PPWR al UE (Regulamentul 2025/40), dar nu reprezintă o dovadă suficientă a conformității în sine; este încă necesară certificarea independentă de la terți.",
-        hy: "RecyClass Aluminum Tool-ը անվճար առցանց ինքնագնահատման հարթակ է, որը հրապարակվել է RecyClass-ի կողմից CIRCPACK-ով (Veolia), որը թույլ է տալիս բրենդներին գնահատել ալյումինե փաթեթավորման վերամշակելիությունը RecyClass վերամշակման մեթոդաբանության հետ՝ համահունչ EN 13430-ին: Օգտագործողները աշխատում են հինգ քայլով. փաթեթավորման տեսակը և բնութագրերը (բանկաներ, շշեր, փայլաթիթեղ, հաստություն, տեսակավորելիություն) և մուտքագրելով ընդհանուր և ալյումինի զուտ քաշը՝ զանգված-բալանսի հարաբերակցությունը հաշվարկելու համար։ || Այնուհետև գործիքը նշանակում է դաս՝ A (95%+ վերամշակելի բովանդակություն), B (80-ից 95%), C (70-ից 80%) կամ Not Recyclable (70%-ից ցածր): Այն նախատեսված է որպես նախագծման և զննման օգնություն, այլ ոչ թե հավաստագրում: RecyClass-ը նշում է, որ արդյունքը կարող է աջակցել ԵՄ-ի PPWR-ի (Կանոնակարգ 2025/40) ապացույցներին, սակայն ինքնին համապատասխանության բավարար ապացույց չէ. անկախ երրորդ կողմի հավաստագրումը դեռևս պահանջվում է։"
-      },
-    journeyPhases: ['Assess'],
-    sector: 'Cross-sector',
-    effort: 'Low',
-    language: 'English',
-    provider: {
-      en: 'Circpack',
-      uk: '',
-      ro: '',
-      hy: ''
-    },
-    access: 'Free',
-    timeRequired: {
-      en: "15 – 30 minutes",
-      uk: "15-30 хвилин",
-      ro: "15-30 de minute",
-      hy: "15-30 րոպե"
-    },
-    preparationNeeded: {
-      en: "Knowledge of your packaging materials including mass, dimensions and design features",
-      uk: "Знання характеристик матеріалів Вашого паковання, зокрема маси, розмірів та особливостей дизайну",
-      ro: "Cunoașterea materialelor dvs. de ambalare, inclusiv masa, dimensiunile și caracteristicile de proiectare",
-      hy: "Ձեր փաթեթավորման նյութերի իմացություն՝ ներառյալ զանգվածը, չափերը և դիզայնի առանձնահատկությունները"
-    },
-    output: {
-      en: "Recyclability class and a downloadable PDF report with improvement recommendations (sign up required to download report).",
-      uk: "Клас придатності до перероблення та PDF-звіт для завантаження з рекомендаціями щодо покращення (для завантаження звіту потрібна реєстрація)",
-      ro: "Clasa de reciclabilitate și un raport PDF descărcabil cu recomandări de îmbunătățire (este necesară înregistrarea pentru a descărca raportul).",
-      hy: "Վերամշակելիության դաս և ներբեռնվող PDF զեկույց՝ բարելավման առաջարկություններով (զեկույցը ներբեռնելու համար անհրաժեշտ է գրանցվել)։"
-    },
-    bestFor: {
-      en: "Manufacturers, brands and retailers using or designing aluminium packagings",
-      uk: "Виробники, бренди та роздрібні продавці, які використовують або проєктують алюмінієве паковання",
-      ro: "Producători, branduri și comercianți cu amănuntul care utilizează sau proiectează ambalaje din aluminiu",
-      hy: "Արտադրողներ, բրենդներ և մանրածախ վաճառողներ, որոնք օգտագործում կամ նախագծում են ալյումինե փաթեթավորում"
-    },
-    format: {
-      en: "Online analysis tool",
-      uk: "Онлайн-інструмент для аналізу",
-      ro: "Instrument de analiză online",
-      hy: "Առցանց վերլուծության գործիք"
-    },
-    toolLink: {
-      en: 'https://tool.recyclass.eu/en/aluminium/tool/#step-1',
-      uk: '',
-      ro: '',
-      hy: ''
-    }
-  },
-  {
     id: 'resource-084',
     slug: 'design-for-x-dfx-framework',
     title: {
@@ -5882,7 +5740,7 @@ const toolCatalogue = [
       hy: "Տպվող գնահատման կտավ"
     },
     toolLink: {
-      en: 'https://usercontent.one/wp/www.use2use.se/wp-content/uploads/2022/03/CircularDesignsEvaluationPack.pdf',
+      en: 'https://www.use2use.se/downloads/',
       uk: '',
       ro: '',
       hy: ''
